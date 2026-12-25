@@ -1,97 +1,95 @@
-<div align="center">
-  <img src="assets/profile-header.svg" alt="Aidan — building practical software for research, writing, and AI" width="100%">
+<a name="aidan"></a>
 
-  <p><strong>AI tooling · Local-first software · Research & writing workflows</strong></p>
-  <p>Building useful tools that make complex work clearer, more controlled, and easier to inspect.</p>
+<img src="assets/profile-header.svg" width="100%" alt="Aidan, independent developer and creator of Prism AI">
 
-  <p>
-    <a href="https://prismai-labs.github.io/Prism-Ai/">Prism AI</a> ·
-    <a href="#projects">Projects</a> ·
-    <a href="https://dev.to/prismaidev">Dev.to</a> ·
-    <a href="https://www.reddit.com/r/PrismAIApp/">Reddit</a> ·
-    <a href="https://www.instagram.com/prismhq.ai/">Instagram</a>
-  </p>
-</div>
+<p align="center">
+  <a href="#prism-ai"><strong>Prism AI</strong></a> &nbsp; / &nbsp;
+  <a href="#developer-tools">Developer tools</a> &nbsp; / &nbsp;
+  <a href="#stack">Stack</a> &nbsp; / &nbsp;
+  <a href="#activity">Activity</a> &nbsp; / &nbsp;
+  <a href="#contact">Contact</a>
+</p>
 
----
+I'm Aidan. I build research software and developer tools with [Prism AI Labs](https://github.com/prismai-labs).
 
-## About
+My favorite question to ask about a piece of software is **“Can I see how it got there?”** For a paper, that means finding the passage behind a claim. For a model, it means seeing which check failed. For Git, it means inspecting a commit before trying to recover it.
 
-I'm Aidan, an independent developer building software around AI, research, writing, and developer workflows.
+## Prism AI
 
-I care about making tools that are practical rather than flashy: clear interfaces, understandable behavior, useful documentation, and honest limitations. A recurring theme across my work is keeping people in control of their data and making important actions easy to inspect before they happen.
+<a href="https://github.com/prismai-labs/Prism-Ai"><img src="assets/prism-card.svg" width="100%" alt="Prism AI for Windows: follow a source marker from Prism Chat into a LaTeX citation in Prism Studio"></a>
 
-**Current areas of focus**
-- Local-first AI applications and model integrations
-- Research organization, technical writing, and document workflows
-- Validation and evaluation tooling
-- Small developer tools that solve specific problems well
+I’m building Prism AI for the awkward stretch between *“I remember reading that”* and *“I can cite it.”*
 
-## Projects
+In **Prism Chat**, keep the quote, your Markdown notes and the question in the same project. In **Prism Studio**, check the reference, review suggested edits and build the paper with LaTeX. Choose a local Ollama model or use your own cloud key in each app.
 
-### [Prism AI](https://github.com/prismai-labs/Prism-Ai)
-<a href="https://github.com/prismai-labs/Prism-Ai">
-  <img src="assets/prism-card.svg" alt="Prism AI — research and writing workspace" width="100%">
-</a>
+**[Explore the sample project](https://prismai-labs.github.io/Prism-Ai/docs/#demo)** · [Website](https://prismai-labs.github.io/Prism-Ai/) · [Repository](https://github.com/prismai-labs/Prism-Ai) · [Windows releases](https://github.com/prismai-labs/Prism-Ai/releases)
 
-A modular research and writing workspace that brings project notes, source material, AI conversations, and LaTeX authoring together.
+<details>
+<summary><strong>Follow one source through the Windows apps</strong></summary>
 
-- **Prism Chat:** Organize project conversations, references, and Markdown notes.
-- **Prism Studio:** Create papers and presentations with LaTeX and BibTeX.
-- **Model options:** Connect local Ollama models, with optional cloud providers configured separately.
+1. Save an exact quote and a note about what it supports. Build an outline from your notes, even without AI.
+2. Inspect the marker in Chat. In a Studio handoff, a source such as `[S1]` becomes `\cite{prismS1}` with an entry in `refs.bib`.
+3. Use `prism-evidence.md` to trace the claim back to the evidence. A citation key can be valid even when the claim is wrong.
 
-[Repository](https://github.com/prismai-labs/Prism-Ai) · [Live workspace](https://prismai-labs.github.io/Prism-Ai/) · [Windows releases](https://github.com/prismai-labs/Prism-Ai/releases)
+[How the handoff works](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/releases/v3.2.0.md) · [Try the Studio interface](https://prismai-labs.github.io/Prism-Ai/workspace.html?mode=studio) (browser preview, not the desktop compiler)
 
-### [Prism Zero](https://github.com/prismai-labs/prism-zero)
-<a href="https://github.com/prismai-labs/prism-zero">
-  <img src="assets/prism-zero-card.svg" alt="Prism Zero — local generation and output verification" width="100%">
-</a>
+</details>
 
-A Python toolkit for local AI workflows that separates generating candidate outputs from checking whether they meet explicit requirements.
+## Developer tools
 
-- Generate candidates from local models or scripted baselines.
-- Validate supported constraints, including schemas and symbolic rules.
-- Curate accepted examples for optional local fine-tuning.
+<p align="center">
+  <a href="https://github.com/prismai-labs/prism-zero"><img src="assets/prism-zero-card.svg" width="48%" alt="Prism Zero, a Python toolkit for checking generated candidates"></a>
+  <a href="https://github.com/prismai-labs/prism-git-panic"><img src="assets/git-panic-card.svg" width="48%" alt="Prism Git Panic, a Rust CLI for inspecting the local reflog"></a>
+</p>
 
-[Repository](https://github.com/prismai-labs/prism-zero) · [Quickstart](https://github.com/prismai-labs/prism-zero#quick-start) · [Validation notes](https://github.com/prismai-labs/prism-zero/blob/main/VALIDATION.md)
+**[Prism Zero](https://github.com/prismai-labs/prism-zero)** · What if a model returns plausible JSON with the wrong fields? Check candidates against explicit rules, feed failures back into a bounded retry and save the ones that pass. [Run the scripted example](https://github.com/prismai-labs/prism-zero#quick-start) without downloading model weights.
 
-### [Prism Git Panic](https://github.com/prismai-labs/prism-git-panic)
-<a href="https://github.com/prismai-labs/prism-git-panic">
-  <img src="assets/git-panic-card.svg" alt="Prism Git Panic — inspect and recover earlier Git commits" width="100%">
-</a>
+**[Prism Git Panic](https://github.com/prismai-labs/prism-git-panic)** · Lost sight of a commit after a rebase? Search your local reflog, inspect the target and preview a recovery branch. Only `--create` writes the branch. Your working files stay put. [Read the safety contract](https://github.com/prismai-labs/prism-git-panic#safety-contract).
 
-A focused Rust CLI for finding earlier commits in the local Git reflog and preserving them on a recovery branch.
+<details>
+<summary>Two small experiments to try locally</summary>
 
-- Search reflog entries and inspect commit details.
-- Preview the recovery target before making changes.
-- Create a branch without switching branches or modifying working files.
+**Check a candidate.** After the [Prism Zero setup](https://github.com/prismai-labs/prism-zero#quick-start), run this from its repository root:
 
-[Repository](https://github.com/prismai-labs/prism-git-panic) · [Installation](https://github.com/prismai-labs/prism-git-panic#installation) · [Usage guide](https://github.com/prismai-labs/prism-git-panic/blob/main/docs/guide.md)
+```sh
+python examples/quickstart.py
+```
 
----
+Look at what the rule accepts. A passing rule only establishes what it checks. [Validation notes](https://github.com/prismai-labs/prism-zero/blob/main/VALIDATION.md)
 
-## Tools & Technologies
+**Find an earlier commit.** With [Git Panic installed](https://github.com/prismai-labs/prism-git-panic#installation), search from inside a local Git repository:
 
-| Area | Tools |
+```sh
+git-panic "rebase"
+```
+
+A search is read-only. It cannot recover uncommitted edits or objects Git has already pruned. [Command guide](https://github.com/prismai-labs/prism-git-panic/blob/main/docs/guide.md)
+
+</details>
+
+## Stack
+
+| Where I use it | What I reach for |
 | :--- | :--- |
-| Languages | Python · Rust · JavaScript · HTML/CSS |
-| AI & ML | Ollama · PyTorch · Hugging Face · PEFT / LoRA |
-| APIs & validation | FastAPI · Pydantic · JSON Schema |
-| Research & writing | Markdown · LaTeX · BibTeX · Tectonic |
-| Data & tooling | SQLite · JSONL · Git · CLI development |
+| Local inference and evaluation | Python, Ollama, PyTorch, PEFT / LoRA |
+| Interfaces and tools | JavaScript, HTML, CSS, Rust, Git |
+| Data and validation | SQLite, JSONL, JSON Schema, Pydantic |
+| Writing and typesetting | Markdown, LaTeX, BibTeX, Tectonic |
 
-## Principles
+## Activity
 
-- **Useful over flashy:** Solve a real problem and keep the workflow understandable.
-- **Control by default:** Make local and external services clearly distinguishable.
-- **Inspectable actions:** Show what a tool will do before important changes.
-- **Honest verification:** Explain exactly what a test or validator proves, and what it doesn't.
-- **Good documentation:** Make setup, limitations, and contribution paths easy to find.
+<a href="https://github.com/prismai-labs/Prism-Ai"><img src="https://img.shields.io/github/stars/prismai-labs/Prism-Ai?style=flat-square&amp;label=Prism%20AI%20stars&amp;labelColor=142335&amp;color=55e6c1" alt="Current Prism AI stars on GitHub"></a>
 
-## Connect
+<a href="https://github.com/akahn30?tab=overview#js-contribution-activity-description"><img src="assets/activity.svg" width="100%" alt="GitHub calendar snapshot, 20 September to 19 December 2026: 1,187 contributions across 49 active days in 13 weeks"></a>
 
-- [Dev.to](https://dev.to/prismaidev)
-- [Prism AI community on Reddit](https://www.reddit.com/r/PrismAIApp/)
-- [Instagram](https://www.instagram.com/prismhq.ai/)
+<sub>13 complete weeks from my GitHub calendar, 20 Sep to 19 Dec 2026. Contributions include more than commits. [Current calendar](https://github.com/akahn30?tab=overview#js-contribution-activity-description) · [Prism AI activity](https://github.com/prismai-labs/Prism-Ai/pulse)</sub>
 
-Feedback, bug reports, and focused contributions are welcome in the [Prism AI issue tracker](https://github.com/prismai-labs/Prism-Ai/issues).
+## Contact
+
+**Which part of your workflow still needs a workaround?** Tell me what you were trying to do and where you got stuck.
+
+[Start a discussion](https://github.com/prismai-labs/Prism-Ai/discussions) · [Discord](https://discord.com/invite/JhuUjdX73k) · [Writing on DEV](https://dev.to/prismaidev) · [Report a bug](https://github.com/prismai-labs/Prism-Ai/issues)
+
+---
+
+<p align="center"><strong>Keep the source. Check the claim. Save the commit.</strong><br><a href="#aidan">Back to the top</a></p>

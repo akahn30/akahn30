@@ -1,6 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="title desc">
-<title id="title">Prism Zero — Local AI Verification Toolkit</title><desc id="desc">A dark technical card describing a local AI workflow for generation, validation, dataset curation, and fine-tuning.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1b22"/><stop offset="1" stop-color="#142c31"/></linearGradient><linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#71f0c5"/><stop offset="1" stop-color="#63b9df"/></linearGradient></defs>
-<rect x="1" y="1" width="1198" height="228" rx="20" fill="url(#bg)" stroke="#326b67"/><rect x="28" y="28" width="4" height="174" rx="2" fill="url(#edge)"/>
-<g font-family="Inter,Segoe UI,Arial,sans-serif"><text x="58" y="55" fill="#8cebd0" font-size="13" font-weight="700" letter-spacing="3">GENERATE / VERIFY / CURATE</text><text x="56" y="112" fill="#f2fffb" font-size="49" font-weight="750" letter-spacing="-1.5">Prism <tspan fill="#7ee4c5">Zero</tspan></text><text x="58" y="151" fill="#c5e2da" font-size="22">Local AI outputs, checked against explicit rules.</text><text x="58" y="190" fill="#91b9ad" font-size="14" font-weight="600" letter-spacing="1.3">PYTHON · VALIDATION · DATASET WORKFLOWS</text></g>
-<g transform="translate(920 36)" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="12" width="130" height="126" rx="15" stroke="#4a8b7e" stroke-width="2" fill="#0b171b" fill-opacity=".55"/><path d="M34 47H83M34 70H105M34 93H72" stroke="#6da99a" stroke-width="5"/><circle cx="115" cy="47" r="7" fill="#65e2b9" stroke="none"/><circle cx="92" cy="70" r="7" fill="#65e2b9" stroke="none"/><path d="m87 111 13 13 27-31" stroke="#75efc6" stroke-width="6"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 190" width="580" height="190" role="img" aria-labelledby="title desc">
+  <title id="title">Prism Zero</title>
+  <desc id="desc">A Python pipeline checks generated candidates against a rule.</desc>
+<defs>
+ <linearGradient id="base" x2="1" y2=".7"><stop stop-color="#080e19"/><stop offset="1" stop-color="#101c2e"/></linearGradient>
+ <radialGradient id="light" cx="0.85" cy="0.55" r=".47" gradientTransform="translate(0 0.55) scale(1 1.28) translate(0 -0.55)"><stop stop-color="#137863" stop-opacity=".4"/><stop offset="1" stop-color="#137863" stop-opacity="0"/></radialGradient>
+
+</defs>
+<rect x="1" y="1" width="578" height="188" rx="20" fill="url(#base)"/>
+<rect x="1" y="1" width="578" height="188" rx="20" fill="url(#light)" stroke="#23384a" stroke-width="2"/>
+
+<text x="33" y="59" font-family="'Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="3" text-anchor="start" fill="#55e6c1">PYTHON</text>
+<text x="30" y="130" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="53" font-weight="650" letter-spacing="-2" text-anchor="start" fill="#f0f6fc">Prism Zero</text>
+<g fill="none" stroke="#59adc0" stroke-width="2"><path d="M355 47H389L429 95H517M355 143H389L429 95M355 95H429"/><circle cx="461" cy="95" r="46" opacity=".32" stroke-dasharray="2 7"/></g>
+<circle cx="355" cy="47" r="16.8" fill="#73b9ff" opacity=".13"/><circle cx="355" cy="47" r="7" fill="#73b9ff" stroke="#0e1422" stroke-width="2"/><circle cx="355" cy="95" r="16.8" fill="#55e6c1" opacity=".13"/><circle cx="355" cy="95" r="7" fill="#55e6c1" stroke="#0e1422" stroke-width="2"/><circle cx="355" cy="143" r="16.8" fill="#73b9ff" opacity=".13"/><circle cx="355" cy="143" r="7" fill="#73b9ff" stroke="#0e1422" stroke-width="2"/><path d="M465 68L491 95 465 122 439 95Z" stroke="#55e6c1" stroke-width="2.5" fill="#133b3b"/><path d="M455 94L462 101 475 87" stroke="#8efade" fill="none" stroke-width="4" stroke-linecap="round"/><circle cx="524" cy="95" r="24" fill="#55e6c1" opacity=".13"/><circle cx="524" cy="95" r="10" fill="#55e6c1" stroke="#0e1422" stroke-width="2"/>
+</svg>
