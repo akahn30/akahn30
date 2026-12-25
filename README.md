@@ -1,22 +1,17 @@
 <a name="aidan"></a>
 
-<img src="assets/profile-header.svg" width="100%" alt="Aidan, independent developer and creator of Prism AI">
-
 <p align="center">
-  <a href="#prism-ai"><strong>Prism AI</strong></a> &nbsp; / &nbsp;
-  <a href="#developer-tools">Developer tools</a> &nbsp; / &nbsp;
-  <a href="#stack">Stack</a> &nbsp; / &nbsp;
-  <a href="#activity">Activity</a> &nbsp; / &nbsp;
-  <a href="#contact">Contact</a>
+  <img src="assets/identity/hero-dark.svg#gh-dark-mode-only" alt="Aidan — independent developer building research software and developer tools" width="100%">
+  <img src="assets/identity/hero-light.svg#gh-light-mode-only" alt="Aidan — independent developer building research software and developer tools" width="100%">
 </p>
 
-I'm Aidan. I build research software and developer tools with [Prism AI Labs](https://github.com/prismai-labs).
+<p align="center"><a href="#prism-ai">Prism AI</a> · <a href="#developer-tools">Developer tools</a> · <a href="#stack">Stack</a> · <a href="#activity">Activity</a> · <a href="#contact">Contact</a></p>
 
-My favorite question to ask about a piece of software is **“Can I see how it got there?”** For a paper, that means finding the passage behind a claim. For a model, it means seeing which check failed. For Git, it means inspecting a commit before trying to recover it.
+I’m Aidan. I build research software and developer tools with [Prism AI Labs](https://github.com/prismai-labs). I care about making sources, checks and changes easy to inspect.
 
 ## Prism AI
 
-<a href="https://github.com/prismai-labs/Prism-Ai"><img src="assets/prism-card.svg" width="100%" alt="Prism AI for Windows: follow a source marker from Prism Chat into a LaTeX citation in Prism Studio"></a>
+<a href="https://github.com/prismai-labs/Prism-Ai"><img src="assets/identity/prism-card-dark.svg#gh-dark-mode-only" width="100%" alt="Prism AI — research and writing"><img src="assets/identity/prism-card-light.svg#gh-light-mode-only" width="100%" alt="Prism AI — research and writing"></a>
 
 I’m building Prism AI for the awkward stretch between *“I remember reading that”* and *“I can cite it.”*
 
@@ -38,8 +33,8 @@ In **Prism Chat**, keep the quote, your Markdown notes and the question in the s
 ## Developer tools
 
 <p align="center">
-  <a href="https://github.com/prismai-labs/prism-zero"><img src="assets/prism-zero-card.svg" width="48%" alt="Prism Zero, a Python toolkit for checking generated candidates"></a>
-  <a href="https://github.com/prismai-labs/prism-git-panic"><img src="assets/git-panic-card.svg" width="48%" alt="Prism Git Panic, a Rust CLI for inspecting the local reflog"></a>
+  <a href="https://github.com/prismai-labs/prism-zero"><img src="assets/identity/zero-card-dark.svg#gh-dark-mode-only" width="48%" alt="Prism Zero — local model workflows"><img src="assets/identity/zero-card-light.svg#gh-light-mode-only" width="48%" alt="Prism Zero — local model workflows"></a>
+  <a href="https://github.com/prismai-labs/prism-git-panic"><img src="assets/identity/git-panic-card-dark.svg#gh-dark-mode-only" width="48%" alt="Prism Git Panic — local Git recovery"><img src="assets/identity/git-panic-card-light.svg#gh-light-mode-only" width="48%" alt="Prism Git Panic — local Git recovery"></a>
 </p>
 
 **[Prism Zero](https://github.com/prismai-labs/prism-zero)** · What if a model returns plausible JSON with the wrong fields? Check candidates against explicit rules, feed failures back into a bounded retry and save the ones that pass. [Run the scripted example](https://github.com/prismai-labs/prism-zero#quick-start) without downloading model weights.
