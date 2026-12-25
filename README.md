@@ -25,6 +25,8 @@ A research-to-writing workspace with two companion apps. Prism Chat organizes pr
 
 [Get the Windows release](https://github.com/prismai-labs/Prism-Ai/releases/latest) · [Try the browser demo](https://prismai-labs.github.io/Prism-Ai/browser-demo.html) · [Read the handbook](https://github.com/prismai-labs/Prism-Ai/tree/Main/docs)
 
+[Repository](https://github.com/prismai-labs/Prism-Ai) · [All releases](https://github.com/prismai-labs/Prism-Ai/releases) · [Issues](https://github.com/prismai-labs/Prism-Ai/issues)
+
 <table>
   <tr>
     <td width="50%" valign="top">
