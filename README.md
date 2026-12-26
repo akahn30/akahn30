@@ -7,7 +7,37 @@
 
 I build **local-first research, writing and developer tools**. My main project is [Prism AI](https://github.com/prismai-labs/Prism-Ai), a workspace for moving from research notes to a finished LaTeX document.
 
-[Featured project](#featured-project) · [More projects](#more-projects) · [Toolkit](#toolkit) · [Connect](#connect)
+[Choose a path](#choose-a-path) · [Featured project](#featured-project) · [More projects](#more-projects) · [Toolkit](#toolkit) · [Connect](#connect)
+
+## Choose a path
+
+Expand a path to find a starting point.
+
+<details open>
+  <summary><strong>Research and write a paper</strong></summary>
+
+  Start in [Prism Chat’s browser preview](https://prismai-labs.github.io/Prism-Ai/workspace.html?mode=chat) to explore projects and Markdown notes. Then open the [Studio preview](https://prismai-labs.github.io/Prism-Ai/workspace.html?mode=studio) to see the writing interface.
+
+  Both previews use sample or simulated behavior. For the Windows workflow, follow the [first-session guide](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/first-session.md).
+</details>
+
+<details>
+  <summary><strong>Explore local AI output checks</strong></summary>
+
+  [Prism Zero’s scripted quick start](https://github.com/prismai-labs/prism-zero#quick-start) walks through candidate generation and explicit checks without downloading a model. [Read the validation notes](https://github.com/prismai-labs/prism-zero/blob/main/VALIDATION.md) to see what a pass means.
+</details>
+
+<details>
+  <summary><strong>Browse developer tools</strong></summary>
+
+  Open the [Git Panic guide](https://github.com/prismai-labs/prism-git-panic/blob/main/docs/guide.md) for the local Git workflow, or see [Prism SDK’s usage example](https://github.com/prismai-labs/prism-sdk#usage-example) for the TypeScript URL helper.
+</details>
+
+<details>
+  <summary><strong>Find a project guide</strong></summary>
+
+  Browse [Prism Docs](https://github.com/prismai-labs/prism-docs) for links to maintained project documentation, or go directly to the [Prism AI handbook](https://github.com/prismai-labs/Prism-Ai/tree/Main/docs).
+</details>
 
 ## Featured project
 
