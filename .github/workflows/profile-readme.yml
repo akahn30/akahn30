@@ -27,11 +27,16 @@ jobs:
 
           root = Path.cwd().resolve()
           readme = Path("README.md").read_text(encoding="utf-8")
-          images = re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', readme)
+          images = [source.split("#", 1)[0] for source in re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', readme)]
           required = {
-              "assets/profile-header.svg",
-              "assets/prism-card.svg",
-              "assets/git-panic-card.svg",
+              "assets/identity/hero-dark.svg",
+              "assets/identity/hero-light.svg",
+              "assets/identity/prism-card-dark.svg",
+              "assets/identity/prism-card-light.svg",
+              "assets/identity/zero-card-dark.svg",
+              "assets/identity/zero-card-light.svg",
+              "assets/identity/git-panic-card-dark.svg",
+              "assets/identity/git-panic-card-light.svg",
           }
           missing = required - set(images)
           if missing:
