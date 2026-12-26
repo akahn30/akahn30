@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="assets/profile-header.svg" width="100%" alt="Aidan, independent developer building research, writing, and AI software">
+  <img src="assets/identity/hero-dark.svg#gh-dark-mode-only" width="100%" alt="Aidan, independent developer building research, writing, and AI software"><img src="assets/identity/hero-light.svg#gh-light-mode-only" width="100%" alt="Aidan, independent developer building research, writing, and AI software">
   <p><strong>Independent developer · AI tooling · Research workflows · Developer tools</strong></p>
   <p>Building practical software with clear behavior, useful details, and fewer black boxes.</p>
-  <p><a href="https://github.com/prismai-labs">PRISM AI LABS</a> · <a href="#featured-work">Featured work</a> · <a href="#toolbox">Toolbox</a> · <a href="#connect">Connect</a></p>
+  <p><a href="https://github.com/prismai-labs">PRISM AI LABS</a> · <a href="#featured-work">Featured work</a> · <a href="#toolbox">Toolbox</a> · <a href="#activity">Activity</a> · <a href="#connect">Connect</a></p>
 </div>
 
 ---
@@ -17,7 +17,7 @@ For research, that means tracing a claim to its source. For AI, it means checkin
 
 ## Featured work
 
-<a href="https://github.com/prismai-labs/Prism-Ai"><img src="assets/prism-card.svg" width="100%" alt="Prism AI for Windows: Prism Chat for research and Prism Studio for LaTeX writing"></a>
+<a href="https://github.com/prismai-labs/Prism-Ai"><img src="assets/identity/prism-card-dark.svg#gh-dark-mode-only" width="100%" alt="Prism AI for Windows: Prism Chat for research and Prism Studio for LaTeX writing"><img src="assets/identity/prism-card-light.svg#gh-light-mode-only" width="100%" alt="Prism AI for Windows: Prism Chat for research and Prism Studio for LaTeX writing"></a>
 
 **[Prism AI for Windows](https://github.com/prismai-labs/Prism-Ai)**
 
@@ -30,13 +30,13 @@ A research-to-writing workspace with two companion apps. Prism Chat organizes pr
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/prismai-labs/prism-zero"><img src="assets/prism-zero-card.svg" width="100%" alt="Prism Zero, a Python toolkit for generating and checking candidate outputs"></a>
+      <a href="https://github.com/prismai-labs/prism-zero"><img src="assets/identity/zero-card-dark.svg#gh-dark-mode-only" width="100%" alt="Prism Zero, a Python toolkit for generating and checking candidate outputs"><img src="assets/identity/zero-card-light.svg#gh-light-mode-only" width="100%" alt="Prism Zero, a Python toolkit for generating and checking candidate outputs"></a>
       <strong><a href="https://github.com/prismai-labs/prism-zero">Prism Zero</a></strong><br>
       An experimental, offline-first Python toolkit for generating candidate outputs, checking explicit rules, and curating accepted examples. A passing check only proves the rules that were actually run.
       <br><a href="https://github.com/prismai-labs/prism-zero#quick-start">Run the quickstart</a> · <a href="https://github.com/prismai-labs/prism-zero/blob/main/VALIDATION.md">Validation notes</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/prismai-labs/prism-git-panic"><img src="assets/git-panic-card.svg" width="100%" alt="Prism Git Panic, a Rust command line tool for inspecting and preserving available Git commits"></a>
+      <a href="https://github.com/prismai-labs/prism-git-panic"><img src="assets/identity/git-panic-card-dark.svg#gh-dark-mode-only" width="100%" alt="Prism Git Panic, a Rust command line tool for inspecting and preserving available Git commits"><img src="assets/identity/git-panic-card-light.svg#gh-light-mode-only" width="100%" alt="Prism Git Panic, a Rust command line tool for inspecting and preserving available Git commits"></a>
       <strong><a href="https://github.com/prismai-labs/prism-git-panic">Prism Git Panic</a></strong><br>
       A read-only-first Rust CLI for searching the local reflog and previewing a recovery branch. It creates a branch only when you explicitly use <code>--create</code>. It does not switch branches or alter working files.
       <br><a href="https://github.com/prismai-labs/prism-git-panic#quick-start">Quick start</a> · <a href="https://github.com/prismai-labs/prism-git-panic#safety-contract">Safety contract</a>
@@ -96,6 +96,12 @@ A research-to-writing workspace with two companion apps. Prism Chat organizes pr
 - **Preview important actions.** Show the proposed change before moving files or preserving a commit.
 - **Be specific about evidence.** A passing test should say exactly what it checked.
 - **Keep the documentation honest.** Label previews, experiments, and production features accurately.
+
+## Activity
+
+<a href="https://github.com/akahn30?tab=overview#js-contribution-activity-description"><img src="assets/activity.svg" width="100%" alt="GitHub calendar snapshot, 20 September to 19 December 2026: 1,187 contributions across 49 active days in 13 weeks"></a>
+
+<sub>13 complete weeks from my GitHub calendar, 20 Sep to 19 Dec 2026. Contributions include more than commits. [Current calendar](https://github.com/akahn30?tab=overview#js-contribution-activity-description) · [Prism AI activity](https://github.com/prismai-labs/Prism-Ai/pulse)</sub>
 
 ## Connect
 
