@@ -5,15 +5,15 @@
 
 # Hello, I'm Aidan.
 
-I build research, writing and developer tools that make important work easier to inspect. My current focus is local AI and the path from source material to a finished document.
+I build research, writing and developer tools with an emphasis on local workflows and work people can inspect. My projects span a Windows research workspace, Python evaluation tooling and a Rust Git utility.
 
-[Featured work](#featured-work) · [Toolbox](#toolbox) · [Connect](#connect) · [Prism AI Labs](https://github.com/prismai-labs)
+[Featured work](#featured-work) · [Developer projects](#developer-projects) · [Toolbox](#toolbox) · [Connect](#connect) · [Prism AI Labs](https://github.com/prismai-labs)
 
 ## Featured work
 
 <a href="https://github.com/prismai-labs/Prism-Ai"><img src="assets/identity/prism-card-dark.svg#gh-dark-mode-only" width="100%" alt="Prism AI for Windows"><img src="assets/identity/prism-card-light.svg#gh-light-mode-only" width="100%" alt="Prism AI for Windows"></a>
 
-**[Prism AI](https://github.com/prismai-labs/Prism-Ai)** — a Windows research and writing workspace. Prism Chat organizes projects and Markdown notes. Prism Studio supports LaTeX, BibTeX and PDF compilation.
+**[Prism AI](https://github.com/prismai-labs/Prism-Ai)** brings research notes and LaTeX writing into two companion applications. Chat organizes projects and Markdown. Studio supports papers, presentations and PDF compilation.
 
 [Windows releases](https://github.com/prismai-labs/Prism-Ai/releases) · [Browser demo](https://prismai-labs.github.io/Prism-Ai/browser-demo.html) · [First session](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/first-session.md)
 
@@ -21,9 +21,10 @@ I build research, writing and developer tools that make important work easier to
 
 | Project | What to explore |
 | --- | --- |
-| [Prism Zero](https://github.com/prismai-labs/prism-zero) | Experimental Python toolkit for generating and checking candidate outputs. Start with the scripted quickstart. |
-| [Prism Git Panic](https://github.com/prismai-labs/prism-git-panic) | Rust CLI for inspecting local Git reflog entries and previewing a recovery branch. |
-| [Prism Docs](https://github.com/prismai-labs/prism-docs) | Navigation across the public Prism project documentation. |
+| [Prism Zero](https://github.com/prismai-labs/prism-zero) | Generate and check candidate outputs with an offline-first Python toolkit. Start with the scripted quickstart. |
+| [Prism Git Panic](https://github.com/prismai-labs/prism-git-panic) | Inspect local Git reflog entries and preview a recovery branch with a Rust CLI. |
+| [Prism SDK](https://github.com/prismai-labs/prism-sdk) | Construct consistent endpoint URLs in TypeScript. |
+| [Prism Docs](https://github.com/prismai-labs/prism-docs) | Find maintained guides across the public Prism projects. |
 
 ## Toolbox
 
