@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="assets/identity/hero-dark.svg#gh-dark-mode-only" width="100%" alt="Aidan — research software and developer tools">
-  <img src="assets/identity/hero-light.svg#gh-light-mode-only" width="100%" alt="Aidan — research software and developer tools">
+  <a href="https://github.com/prismai-labs/Prism-Ai"><img src="assets/identity/prism-logo.jpg" width="190" alt="Prism AI logo — purple prism with pink, yellow and green rays"></a>
 </p>
 
 # Hi, I'm Aidan
@@ -41,7 +40,9 @@ Expand a path to find a starting point.
 
 ## Featured project
 
-<a href="https://github.com/prismai-labs/Prism-Ai"><img src="assets/identity/prism-card-dark.svg#gh-dark-mode-only" width="100%" alt="Prism AI — research and writing"><img src="assets/identity/prism-card-light.svg#gh-light-mode-only" width="100%" alt="Prism AI — research and writing"></a>
+[![Prism Chat browser preview in sample mode](https://raw.githubusercontent.com/prismai-labs/Prism-Ai/Main/assets/identity/prism-chat-browser-preview.png)](https://prismai-labs.github.io/Prism-Ai/workspace.html?mode=chat)
+
+*Click the preview to explore the sample Chat workspace.*
 
 **[Prism AI](https://github.com/prismai-labs/Prism-Ai)** brings two Windows applications together. Prism Chat organizes projects and Markdown notes. Prism Studio supports LaTeX papers, presentations, BibTeX references and PDF compilation.
 
