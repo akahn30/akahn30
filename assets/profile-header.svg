@@ -1,56 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 384" width="1200" height="384" role="img" aria-labelledby="title desc">
-  <title id="title">Aidan. Independent developer.</title>
-  <desc id="desc">Aidan, creator of Prism AI. A mint signal crosses a family of blue and violet orbits.</desc>
-<defs>
- <linearGradient id="base" x2="1" y2=".7"><stop stop-color="#080e19"/><stop offset="1" stop-color="#101c2e"/></linearGradient>
- <radialGradient id="light" cx="0.75" cy="0.45" r=".47" gradientTransform="translate(0 0.45) scale(1 1.28) translate(0 -0.45)"><stop stop-color="#197778" stop-opacity=".4"/><stop offset="1" stop-color="#197778" stop-opacity="0"/></radialGradient>
- <pattern id="vellum" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="#d2ddff" opacity=".12"/></pattern>
-</defs>
-<rect x="1" y="1" width="1198" height="382" rx="25" fill="url(#base)"/>
-<rect x="1" y="1" width="1198" height="382" rx="25" fill="url(#light)" stroke="#23384a" stroke-width="2"/>
-<rect width="1200" height="384" rx="25" fill="url(#vellum)"/>
-<defs>
- <linearGradient id="orbit" gradientUnits="userSpaceOnUse" x1="662" y1="96" x2="1096" y2="263"><stop stop-color="#55e6c1"/><stop offset=".43" stop-color="#73b9ff"/><stop offset="1" stop-color="#b09aff"/></linearGradient>
- <radialGradient id="pool"><stop stop-color="#7050d5" stop-opacity=".36"/><stop offset="1" stop-color="#7050d5" stop-opacity="0"/></radialGradient>
-</defs>
-<ellipse cx="983" cy="234" rx="211" ry="147" fill="url(#pool)"/>
-<g stroke="#7fa0c5" fill="none" opacity=".32"><path stroke-dasharray="2 8" d="M562 192H1162M872 17V367"/><circle cx="872" cy="192" r="160"/><circle cx="872" cy="192" r="138" stroke-dasharray="2 10"/></g>
-<g stroke="url(#orbit)" stroke-width="1.6" fill="none">
- <ellipse cx="872" cy="192" rx="232" ry="66" transform="rotate(-34 872 192)" opacity="0.83"/>
- <ellipse cx="872" cy="192" rx="232" ry="68" transform="rotate(-29.75 872 192)" opacity="0.77"/>
- <ellipse cx="872" cy="192" rx="232" ry="70" transform="rotate(-25.5 872 192)" opacity="0.71"/>
- <ellipse cx="872" cy="192" rx="232" ry="72" transform="rotate(-21.25 872 192)" opacity="0.65"/>
- <ellipse cx="872" cy="192" rx="232" ry="74" transform="rotate(-17 872 192)" opacity="0.59"/>
- <ellipse cx="872" cy="192" rx="232" ry="76" transform="rotate(-12.75 872 192)" opacity="0.54"/>
- <ellipse cx="872" cy="192" rx="232" ry="78" transform="rotate(-8.5 872 192)" opacity="0.48"/>
- <ellipse cx="872" cy="192" rx="232" ry="80" transform="rotate(-4.25 872 192)" opacity="0.42"/>
- <ellipse cx="872" cy="192" rx="232" ry="82" transform="rotate(0 872 192)" opacity="0.36"/>
- <ellipse cx="872" cy="192" rx="232" ry="80" transform="rotate(4.25 872 192)" opacity="0.42"/>
- <ellipse cx="872" cy="192" rx="232" ry="78" transform="rotate(8.5 872 192)" opacity="0.48"/>
- <ellipse cx="872" cy="192" rx="232" ry="76" transform="rotate(12.75 872 192)" opacity="0.54"/>
- <ellipse cx="872" cy="192" rx="232" ry="74" transform="rotate(17 872 192)" opacity="0.59"/>
- <ellipse cx="872" cy="192" rx="232" ry="72" transform="rotate(21.25 872 192)" opacity="0.65"/>
- <ellipse cx="872" cy="192" rx="232" ry="70" transform="rotate(25.5 872 192)" opacity="0.71"/>
- <ellipse cx="872" cy="192" rx="232" ry="68" transform="rotate(29.75 872 192)" opacity="0.77"/>
- <ellipse cx="872" cy="192" rx="232" ry="66" transform="rotate(34 872 192)" opacity="0.83"/>
-</g>
-<path d="M570 248C678 248 763 303 882 187S1050 108 1138 108" fill="none" stroke="url(#orbit)" stroke-width="2"/>
-<style>
-@keyframes travel { from { stroke-dashoffset:14; } to { stroke-dashoffset:-1000; } }
-@media (prefers-reduced-motion:no-preference) { .glint { animation:travel 2.4s ease-in-out 2; } }
-</style>
-<path class="glint" d="M570 248C678 248 763 303 882 187S1050 108 1138 108" pathLength="1000" fill="none" stroke="#e5fff8" stroke-linecap="round" stroke-width="3" stroke-dasharray="14 1014" stroke-dashoffset="14"/>
-<circle cx="570" cy="248" r="12" fill="#55e6c1" opacity=".13"/><circle cx="570" cy="248" r="5" fill="#55e6c1" stroke="#0e1422" stroke-width="2"/>
-<circle cx="1138" cy="108" r="14.4" fill="#b09aff" opacity=".13"/><circle cx="1138" cy="108" r="6" fill="#b09aff" stroke="#0e1422" stroke-width="2"/>
-<circle cx="872" cy="192" r="26.4" fill="#55e6c1" opacity=".13"/><circle cx="872" cy="192" r="11" fill="#55e6c1" stroke="#0e1422" stroke-width="2"/>
-<path transform="translate(645 90) scale(1)" d="M0-10C1-2 2-1 10 0 2 1 1 2 0 10-1 2-2 1-10 0-2-1-1-2 0-10Z" fill="#55e6c1"/>
-<path transform="translate(1099 313) scale(0.9)" d="M0-10C1-2 2-1 10 0 2 1 1 2 0 10-1 2-2 1-10 0-2-1-1-2 0-10Z" fill="#b09aff"/>
-<path transform="translate(1056 48) scale(0.5)" d="M0-10C1-2 2-1 10 0 2 1 1 2 0 10-1 2-2 1-10 0-2-1-1-2 0-10Z" fill="#a7c5ff"/>
-<path d="M588 44h12m-6 -6v12" stroke="#8396af" opacity=".62" fill="none"/>
-<path d="M1149 342h12m-6 -6v12" stroke="#8396af" opacity=".62" fill="none"/>
-<text x="64" y="76" font-family="'Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="20" font-weight="700" letter-spacing="3" text-anchor="start" fill="#55e6c1">AKAHN30</text>
-<path d="M193 69H257" stroke="#5f8294" stroke-width="2"/>
-<text x="275" y="76" font-family="'Cascadia Code',Consolas,'Liberation Mono',monospace" font-size="18" font-weight="400" letter-spacing="2" text-anchor="start" fill="#bed0df">INDEPENDENT DEVELOPER</text>
-<text x="56" y="237" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="161" font-weight="700" letter-spacing="-8" text-anchor="start" fill="#f4f8fd">Aidan<tspan dx="8" fill="#55e6c1">.</tspan></text>
-<text x="65" y="314" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="39" font-weight="400" letter-spacing="-1" text-anchor="start" fill="#cad9ea">Creator of Prism AI</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Aidan | Independent Developer</title>
+  <desc id="desc">A premium dark navy profile banner with violet, blue, and cyan prism geometry, introducing Aidan and his software projects.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080D1B"/><stop offset=".55" stop-color="#101A32"/><stop offset="1" stop-color="#111A35"/></linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C4A0FF"/><stop offset=".55" stop-color="#9B5CFF"/><stop offset="1" stop-color="#5A45F5"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#77C9FF"/><stop offset="1" stop-color="#176BFF"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8DF4F0"/><stop offset="1" stop-color="#13B8D4"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#5A45F5" stop-opacity=".34"/><stop offset="1" stop-color="#5A45F5" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#AFC4FF" stroke-opacity=".07" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <ellipse cx="946" cy="170" rx="285" ry="230" fill="url(#glow)"/>
+  <path d="M0 288C190 250 300 342 478 298S780 243 1200 290" fill="none" stroke="#9B5CFF" stroke-opacity=".16" stroke-width="2"/>
+  <path d="M0 310C240 274 338 356 540 316S852 278 1200 316" fill="none" stroke="#13B8D4" stroke-opacity=".13" stroke-width="1.5"/>
+  <g fill="none" stroke="#A9B9E8" stroke-opacity=".17"><circle cx="930" cy="174" r="128"/><circle cx="930" cy="174" r="154" stroke-dasharray="2 10"/><ellipse cx="930" cy="174" rx="205" ry="75" transform="rotate(-28 930 174)"/><ellipse cx="930" cy="174" rx="205" ry="75" transform="rotate(28 930 174)"/></g>
+  <g transform="translate(930 174)">
+    <polygon points="0,-104 91,-52 91,52 0,104 -91,52 -91,-52" fill="#0B1430" fill-opacity=".92" stroke="#B9C8F2" stroke-opacity=".62" stroke-width="2"/>
+    <polygon points="0,-104 0,0 -91,-52" fill="url(#blue)" fill-opacity=".92"/>
+    <polygon points="0,-104 91,-52 0,0" fill="url(#violet)"/>
+    <polygon points="91,-52 91,52 0,0" fill="#5A45F5" fill-opacity=".96"/>
+    <polygon points="91,52 0,104 0,0" fill="url(#cyan)" fill-opacity=".9"/>
+    <polygon points="0,104 -91,52 0,0" fill="#176BFF" fill-opacity=".92"/>
+    <polygon points="-91,52 -91,-52 0,0" fill="#9B5CFF" fill-opacity=".9"/>
+    <polygon points="0,-43 39,-22 39,22 0,43 -39,22 -39,-22" fill="#101A32" stroke="#E3E9FF" stroke-opacity=".8" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="6" fill="#F6F8FF"/>
+  </g>
+  <circle cx="1112" cy="74" r="5" fill="#13B8D4"/><circle cx="754" cy="282" r="4" fill="#9B5CFF"/><circle cx="1060" cy="286" r="3" fill="#F6F8FF" fill-opacity=".72"/>
+  <text x="76" y="84" fill="#AAB8E6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="4">AKAHN30  /  INDEPENDENT DEVELOPER</text>
+  <path d="M76 108H292" stroke="#9B5CFF" stroke-width="3" stroke-linecap="round"/>
+  <text x="72" y="210" fill="#F6F8FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="98" font-weight="750" letter-spacing="-5">Aidan<tspan fill="#9B5CFF">.</tspan></text>
+  <text x="80" y="258" fill="#D4DCF2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="450">Building practical software for research, writing, and AI.</text>
+  <text x="80" y="309" fill="#8EA3CE" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="650" letter-spacing="2.2">RESEARCH SYSTEMS  ·  LOCAL AI  ·  DEVELOPER TOOLS</text>
+  <rect x="1" y="1" width="1198" height="358" rx="21" fill="none" stroke="#A5B8E8" stroke-opacity=".22"/>
 </svg>
