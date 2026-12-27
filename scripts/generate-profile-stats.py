@@ -105,6 +105,85 @@ def collect_languages(repositories: list[dict]) -> tuple[dict[str, int], int]:
     return totals, stars
 
 
+
+def collect_contributions() -> dict[str, int]:
+    """Read public profile contribution totals and streaks via GitHub GraphQL."""
+    token = os.environ.get("GITHUB_TOKEN")
+    if not token:
+        raise RuntimeError("GITHUB_TOKEN is required for contribution telemetry.")
+    today = dt.datetime.now(dt.timezone.utc).date()
+    start = dt.date(2000, 1, 1)
+    query = """
+    query($login: String!, $from: DateTime!, $to: DateTime!) {
+      user(login: $login) {
+        contributionsCollection(from: $from, to: $to) {
+          totalCommitContributions
+          contributionCalendar {
+            totalContributions
+            weeks { contributionDays { date contributionCount } }
+          }
+        }
+      }
+    }
+    """
+    payload = json.dumps({
+        "query": query,
+        "variables": {
+            "login": USERNAME,
+            "from": f"{start.isoformat()}T00:00:00Z",
+            "to": f"{today.isoformat()}T23:59:59Z",
+        },
+    }).encode("utf-8")
+    request = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Accept": "application/vnd.github+json",
+            "Content-Type": "application/json",
+            "User-Agent": "Clearcut-Labs-Profile-Stats",
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            result = json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", "replace")[:500]
+        raise RuntimeError(f"GitHub GraphQL returned HTTP {exc.code}: {detail}") from exc
+    if result.get("errors"):
+        raise RuntimeError(f"GitHub GraphQL error: {result['errors'][0].get('message', 'unknown error')}")
+    user = result.get("data", {}).get("user")
+    if not user:
+        raise RuntimeError(f"GitHub user {USERNAME} was not found in contribution telemetry.")
+    collection = user["contributionsCollection"]
+    calendar = collection["contributionCalendar"]
+    days = {
+        dt.date.fromisoformat(day["date"]): int(day["contributionCount"])
+        for week in calendar["weeks"] for day in week["contributionDays"]
+    }
+    current = 0
+    cursor = today
+    while cursor in days and days[cursor] > 0:
+        current += 1
+        cursor -= dt.timedelta(days=1)
+    if current == 0 and today in days and days[today] == 0:
+        cursor = today - dt.timedelta(days=1)
+        while cursor in days and days[cursor] > 0:
+            current += 1
+            cursor -= dt.timedelta(days=1)
+    longest = run = 0
+    for day in sorted(days):
+        run = run + 1 if days[day] > 0 else 0
+        longest = max(longest, run)
+    return {
+        "commits": int(collection.get("totalCommitContributions") or 0),
+        "contributions": int(calendar.get("totalContributions") or 0),
+        "current_streak": current,
+        "longest_streak": longest,
+    }
+
+
 def palette(theme: str) -> dict[str, str]:
     if theme == "light":
         return {
@@ -139,17 +218,20 @@ def svg_start(title: str, description: str, width: int, height: int, colors: dic
     )
 
 
-def render_stats(theme: str, public_repos: int, stars: int, followers: int, updated: str) -> str:
+def render_stats(theme: str, public_repos: int, stars: int, followers: int, contributions: dict[str, int], updated: str) -> str:
     c = palette(theme)
     metrics = [
         ("PUBLIC REPOS", f"{public_repos:,}"),
         ("STARS", f"{stars:,}"),
         ("FOLLOWERS", f"{followers:,}"),
+        ("TOTAL COMMITS", f"{contributions['commits']:,}"),
+        ("CONTRIBUTIONS", f"{contributions['contributions']:,}"),
+        ("CURRENT STREAK", f"{contributions['current_streak']}d"),
     ]
     parts = [svg_start(
         f"GitHub profile stats for {USERNAME}",
         f"Public repository, star, and follower counts for {USERNAME}. Updated {updated}.",
-        600, 184, c
+        600, 330, c
     )]
     parts.append(
         f'<text x="24" y="36" fill="{c["accent"]}" font-family="Inter,Segoe UI,Arial,sans-serif" '
@@ -160,12 +242,12 @@ def render_stats(theme: str, public_repos: int, stars: int, followers: int, upda
     for index, (label, value) in enumerate(metrics):
         x = 24 + index * 184
         parts.append(
-            f'<rect x="{x}" y="55" width="168" height="103" rx="12" '
+            f'<rect x="{x}" y="{55 + (index // 3) * 118}" width="168" height="103" rx="12" '
             f'fill="{c["surface"]}" stroke="{c["line"]}"/>'
-            f'<text x="{x+15}" y="82" fill="{c["muted"]}" '
+            f'<text x="{x+15}" y="{82 + (index // 3) * 118}" fill="{c["muted"]}" '
             f'font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" '
             f'font-weight="700" letter-spacing="1.1">{label}</text>'
-            f'<text x="{x+15}" y="132" fill="{c["text"]}" '
+            f'<text x="{x+15}" y="{132 + (index // 3) * 118}" fill="{c["text"]}" '
             f'font-family="Inter,Segoe UI,Arial,sans-serif" font-size="35" '
             f'font-weight="800">{value}</text>'
         )
@@ -235,12 +317,13 @@ def main() -> None:
     public_repositories = [repo for repo in repositories if not repo.get("private")]
     languages, stars = collect_languages(public_repositories)
     followers = int(profile.get("followers") or 0)
+    contributions = collect_contributions()
     updated = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
 
     OUT.mkdir(parents=True, exist_ok=True)
     for theme in ("dark", "light"):
         (OUT / f"github-{theme}.svg").write_text(
-            render_stats(theme, len(public_repositories), stars, followers, updated),
+            render_stats(theme, len(public_repositories), stars, followers, contributions, updated),
             encoding="utf-8",
         )
         (OUT / f"languages-{theme}.svg").write_text(
@@ -250,7 +333,8 @@ def main() -> None:
     print(
         f"Generated local profile cards for {USERNAME}: "
         f"{len(public_repositories)} public repositories, {stars} stars, "
-        f"{followers} followers, {len(languages)} languages."
+        f"{followers} followers, {contributions['commits']} commits, "
+        f"{contributions['current_streak']} day current streak, {len(languages)} languages."
     )
 
 
