@@ -7,9 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/clearcut-labs/Prism-Ai">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=680&lines=%3E+founder+%40+Clearcut+Labs+%E2%80%94+local-first+software;%3E+building+Prism+AI+%E2%80%94+notes+to+typeset+LaTeX;%3E+Python+%C2%B7+Rust+%C2%B7+TypeScript+%C2%B7+Ollama+%C2%B7+Tectonic" alt="Typing terminal prompt">
-  </a>
+  <strong>Founder at Clearcut Labs · Building Prism AI · Local-first research and developer tools</strong><br>
+  <sub>Python · Rust · TypeScript · Ollama · LaTeX · Tectonic</sub>
 </p>
 
 <p align="center">
@@ -169,14 +168,6 @@ Open a command to explore my setup, projects, and a small Easter egg.
 </table>
 
 <p align="center"><sub>These cards are generated from public repository data and refreshed daily by GitHub Actions. They are stored in this repository, so the README does not rely on an external stats-image service.</sub></p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=akahn30&theme=tokyonight&hide_border=true&background=0d1117">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=akahn30&theme=default&hide_border=true">
-    <img src="https://streak-stats.demolab.com?user=akahn30&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak">
-  </picture>
-</p>
 
 <p align="center">
   <picture>
