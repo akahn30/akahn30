@@ -230,11 +230,12 @@ def render_stats(theme: str, public_repos: int, stars: int, followers: int, cont
         ("COMMITS / 12 MO", f"{contributions['commits_last_12_months']:,}"),
         ("CONTRIBUTIONS / 12 MO", f"{contributions['contributions']:,}"),
         ("CURRENT STREAK", f"{contributions['current_streak']}d"),
+        ("LONGEST STREAK", f"{contributions['longest_streak']}d"),
     ]
     parts = [svg_start(
         f"GitHub profile stats for {USERNAME}",
         f"Public repository, star, and follower counts for {USERNAME}. Updated {updated}.",
-        600, 330, c
+        600, 448, c
     )]
     parts.append(
         f'<text x="24" y="36" fill="{c["accent"]}" font-family="Inter,Segoe UI,Arial,sans-serif" '
@@ -243,7 +244,7 @@ def render_stats(theme: str, public_repos: int, stars: int, followers: int, cont
         f'font-family="ui-monospace,Consolas,monospace" font-size="11">UPDATED {updated.upper()}</text>'
     )
     for index, (label, value) in enumerate(metrics):
-        x = 24 + index * 184
+        x = 24 + (index % 3) * 184
         parts.append(
             f'<rect x="{x}" y="{55 + (index // 3) * 118}" width="168" height="103" rx="12" '
             f'fill="{c["surface"]}" stroke="{c["line"]}"/>'
