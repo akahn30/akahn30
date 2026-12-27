@@ -27,7 +27,7 @@ jobs:
 
       - name: Generate cards from public GitHub data
         env:
-          GITHUB_TOKEN: \${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
           GITHUB_PROFILE_USERNAME: akahn30
         run: python scripts/generate-profile-stats.py
 
