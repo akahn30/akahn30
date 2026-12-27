@@ -35,12 +35,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats/*.svg
+          git add assets/stats/*.svg assets/stats/profile-telemetry.json
           if git diff --cached --quiet; then
             echo "Profile stats are already current."
             exit 0
           fi
           git commit -m "chore(profile): refresh public GitHub stats cards"
-          git fetch origin main
-          git rebase origin/main
           git push

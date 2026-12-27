@@ -26,7 +26,7 @@
 
 ## Interactive Terminal
 
-Open a command to explore my setup, projects, and a small Easter egg.
+[Launch the live interactive terminal ↗](https://clearcut-labs.github.io/Prism-Ai/terminal.html) to run `whoami`, `cat stack.json`, `ls -la projects/`, `stats`, and `./secret.sh` in a browser-based terminal. The compact command reference below also works directly in GitHub.
 
 <details open>
   <summary><code>$ whoami</code></summary>
