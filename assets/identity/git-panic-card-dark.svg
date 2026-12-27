@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="150" viewBox="0 0 560 150" role="img" aria-labelledby="title desc">
-  <title id="title">Prism Git Panic — Local Git recovery</title>
+  <title id="title">Prism Git Panic  -  Local Git recovery</title>
   <desc id="desc">Prism Git Panic, a Clearcut Labs project. Local Git recovery.</desc>
   <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1E24"/><stop offset="1" stop-color="#132E33"/></linearGradient></defs>
   <rect width="560" height="150" rx="14" fill="url(#bg)"/>

@@ -30,6 +30,14 @@ jobs:
 
           root = Path.cwd().resolve()
           readme = Path("README.md").read_text(encoding="utf-8")
+          for path in root.rglob("*"):
+              if path.is_file() and path.suffix.lower() in {".md", ".mdx", ".txt", ".html", ".svg", ".py", ".js", ".ts", ".css", ".yml", ".yaml", ".json"}:
+                  try:
+                      content = path.read_text(encoding="utf-8")
+                  except UnicodeDecodeError:
+                      continue
+                  if chr(0x2014) in content:
+                      raise SystemExit(f"Em dash found in {path.relative_to(root)}")
           images = [source.split("#", 1)[0] for source in re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', readme)]
           sources = [source.split("#", 1)[0] for source in re.findall(r'<source\b[^>]*\bsrcset="([^"]+)"', readme)]
           markdown_images = re.findall(r'!\[[^\]]*\]\(([^)\s]+)', readme)
@@ -37,9 +45,10 @@ jobs:
           required = {
               "assets/hero-dark.svg",
               "assets/hero-light.svg",
-              "assets/terminal-demo.svg",
               "assets/workflow-motion.svg",
               "assets/ship-loop.svg",
+              "assets/signal-orbit.svg",
+              "assets/focus-grid.svg",
               "assets/identity/prism-card-dark.svg",
               "assets/identity/prism-card-light.svg",
               "assets/identity/zero-card-dark.svg",
