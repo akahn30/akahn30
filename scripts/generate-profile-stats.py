@@ -333,6 +333,17 @@ def main() -> None:
             render_languages(theme, languages, updated),
             encoding="utf-8",
         )
+    (OUT / "profile-telemetry.json").write_text(
+        json.dumps({
+            "username": USERNAME,
+            "updated": updated,
+            "public_repositories": len(public_repositories),
+            "stars": stars,
+            "followers": followers,
+            **contributions,
+        }, indent=2) + "\\n",
+        encoding="utf-8",
+    )
     print(
         f"Generated local profile cards for {USERNAME}: "
         f"{len(public_repositories)} public repositories, {stars} stars, "
