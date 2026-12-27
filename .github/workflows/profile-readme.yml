@@ -18,6 +18,9 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Validate profile stats generator syntax
+        run: python3 -m py_compile scripts/generate-profile-stats.py
+
       - name: Validate local SVGs and README image references
         run: |
           python3 - <<'PY'
@@ -43,6 +46,10 @@ jobs:
               "assets/identity/zero-card-light.svg",
               "assets/identity/git-panic-card-dark.svg",
               "assets/identity/git-panic-card-light.svg",
+              "assets/stats/github-dark.svg",
+              "assets/stats/github-light.svg",
+              "assets/stats/languages-dark.svg",
+              "assets/stats/languages-light.svg",
           }
           missing = required - all_refs
           if missing:
