@@ -16,7 +16,7 @@ permissions:
 
 concurrency:
   group: profile-stats
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   refresh:
@@ -41,4 +41,6 @@ jobs:
             exit 0
           fi
           git commit -m "chore(profile): refresh public GitHub stats cards"
+          git fetch origin main
+          git rebase origin/main
           git push
