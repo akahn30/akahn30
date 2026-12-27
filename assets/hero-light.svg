@@ -1,47 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Aidan — Clearcut Labs">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">Aidan, founder at Clearcut Labs</title>
+  <desc id="desc">Aidan's developer profile with the Clearcut Labs C mark and a concise overview of his work in research, writing, and local AI.</desc>
   <defs>
-    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="55%" stop-color="#f6f8fa"/>
-      <stop offset="100%" stop-color="#f3e8ff"/>
-    </linearGradient>
-    <linearGradient id="accent-light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7c3aed"/>
-      <stop offset="50%" stop-color="#db2777"/>
-      <stop offset="100%" stop-color="#0284c7"/>
-    </linearGradient>
-    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0f172a" stroke-opacity="0.045" stroke-width="1"/>
-    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7FCFA"/><stop offset="1" stop-color="#E8F5F0"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#138D7B"/><stop offset="1" stop-color="#0C8B79"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#0C4038" stroke-opacity=".045"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#138D7B" stop-opacity=".16"/><stop offset="1" stop-color="#138D7B" stop-opacity="0"/></radialGradient>
   </defs>
-  <rect width="900" height="220" rx="16" fill="url(#bg-light)"/>
-  <rect width="900" height="220" rx="16" fill="url(#grid-light)"/>
-  <rect x="1" y="1" width="898" height="218" rx="15" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
-
-  <!-- Terminal top bar -->
-  <circle cx="32" cy="28" r="6" fill="#ff5f56"/>
-  <circle cx="52" cy="28" r="6" fill="#ffbd2e"/>
-  <circle cx="72" cy="28" r="6" fill="#27c93f"/>
-  <text x="450" y="32" text-anchor="middle" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">aidan@clearcut-labs ~ zsh</text>
-  <line x1="0" y1="48" x2="900" y2="48" stroke="#d0d7de" stroke-width="1"/>
-
-  <!-- Geometric Prism / Clearcut mark -->
-  <polygon points="105,82 148,158 62,158" fill="none" stroke="url(#accent-light)" stroke-width="3" stroke-linejoin="round"/>
-  <line x1="42" y1="128" x2="84" y2="120" stroke="#1f2328" stroke-width="2" stroke-linecap="round"/>
-  <line x1="126" y1="116" x2="174" y2="104" stroke="#7c3aed" stroke-width="2" stroke-linecap="round"/>
-  <line x1="130" y1="124" x2="178" y2="124" stroke="#db2777" stroke-width="2" stroke-linecap="round"/>
-  <line x1="134" y1="132" x2="174" y2="144" stroke="#0284c7" stroke-width="2" stroke-linecap="round"/>
-
-  <!-- Title & Hook -->
-  <text x="208" y="108" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">Aidan</text>
-  <text x="328" y="108" fill="url(#accent-light)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="600">@akahn30</text>
-  <text x="208" y="142" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17">Founder @ Clearcut Labs · Building Prism AI &amp; local-first developer tools</text>
-
-  <!-- Bottom pills -->
-  <rect x="208" y="162" width="110" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
-  <text x="263" y="179" text-anchor="middle" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">Python · Rust</text>
-  <rect x="328" y="162" width="116" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
-  <text x="386" y="179" text-anchor="middle" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">TypeScript</text>
-  <rect x="454" y="162" width="128" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
-  <text x="518" y="179" text-anchor="middle" fill="#db2777" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">Local AI · LaTeX</text>
+  <rect width="900" height="220" rx="16" fill="url(#bg)"/>
+  <rect width="900" height="220" rx="16" fill="url(#grid)"/>
+  <rect x="1" y="1" width="898" height="218" rx="15" fill="none" stroke="#B6D9CF" stroke-width="1.5"/>
+  <rect x="0" y="0" width="900" height="48" rx="16" fill="#FFFFFF" opacity=".5"/>
+  <path d="M0 48H900" stroke="#B6D9CF"/>
+  <circle cx="32" cy="28" r="6" fill="#FF6B66"/><circle cx="52" cy="28" r="6" fill="#F6C65B"/><circle cx="72" cy="28" r="6" fill="#54EBCB"/>
+  <text x="450" y="32" text-anchor="middle" fill="#56716B" font-family="ui-monospace,Consolas,monospace" font-size="12">aidan@clearcut-labs ~ studio</text>
+  <ellipse cx="114" cy="124" rx="92" ry="82" fill="url(#glow)"/>
+  <g transform="translate(46 61) scale(.27)"><g>
+  <path d="M256 42 438 147v49L256 91 116 172v168l140 81 182-105v49L256 470 68 362V150Z" fill="#54EBCB"/>
+  <path d="m116 320 68-39v30l72 41 96-55 86 19-182 105-140-81Z" fill="#F4FBF8"/>
+  <path d="m184 231 72-41 96 55v52l-96 55-72-41Z" fill="#07141B"/>
+  <path d="m184 231 72-41 96 55-66 38-30-17-72 41Z" fill="#118F7A"/>
+  <path d="m352 245 86-49v120l-86-19Z" fill="#07141B"/>
+</g></g>
+  <text x="225" y="105" fill="#102A2D" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="-1">Aidan</text>
+  <text x="345" y="105" fill="url(#accent)" font-family="ui-monospace,Consolas,monospace" font-size="19" font-weight="650">@akahn30</text>
+  <text x="225" y="138" fill="#365C55" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16.5">Founder at Clearcut Labs · Building Prism AI and local-first tools</text>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="11.5" font-weight="650">
+    <rect x="225" y="163" width="105" height="26" rx="13" fill="#DFF2EB" stroke="#B6D9CF"/>
+    <text x="277.5" y="180" text-anchor="middle" fill="#0C8B79">PYTHON · RUST</text>
+    <rect x="340" y="163" width="118" height="26" rx="13" fill="#DFF2EB" stroke="#B6D9CF"/>
+    <text x="399" y="180" text-anchor="middle" fill="#0C8B79">TYPESCRIPT</text>
+    <rect x="468" y="163" width="148" height="26" rx="13" fill="#DFF2EB" stroke="#B6D9CF"/>
+    <text x="542" y="180" text-anchor="middle" fill="#0C8B79">LOCAL AI · LATEX</text>
+  </g>
+  <path d="M680 70h168" stroke="#B6D9CF" stroke-opacity=".55"/>
+  <text x="848" y="92" text-anchor="end" fill="#56716B" font-family="ui-monospace,Consolas,monospace" font-size="10" letter-spacing="1.6">CLEARCUT LABS</text>
+  <path d="M680 151h168" stroke="#B6D9CF" stroke-opacity=".35"/>
+  <circle cx="700" cy="151" r="3" fill="#138D7B"/><circle cx="720" cy="151" r="3" fill="#138D7B" opacity=".6"/><circle cx="740" cy="151" r="3" fill="#138D7B" opacity=".3"/>
 </svg>

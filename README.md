@@ -145,9 +145,30 @@ Open a command to explore my setup, projects, and a small Easter egg.
 
 ## Live Telemetry
 
-| GitHub Stats | Top Languages |
-|:--:|:--:|
-| ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=akahn30&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=8affd4&icon_color=43c8ff&text_color=c9d5e7) | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=akahn30&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=8affd4&text_color=c9d5e7) |
+<table>
+  <tr>
+    <th width="50%">GitHub Stats</th>
+    <th width="50%">Top Languages</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/stats/github-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="assets/stats/github-light.svg">
+        <img src="assets/stats/github-dark.svg" width="100%" alt="GitHub public repository, star, and follower stats for akahn30">
+      </picture>
+    </td>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/stats/languages-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="assets/stats/languages-light.svg">
+        <img src="assets/stats/languages-dark.svg" width="100%" alt="Top programming languages across public repositories owned by akahn30">
+      </picture>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>These cards are generated from public repository data and refreshed daily by GitHub Actions. They are stored in this repository, so the README does not rely on an external stats-image service.</sub></p>
 
 <p align="center">
   <picture>

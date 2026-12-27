@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="254" viewBox="0 0 600 254" role="img" aria-labelledby="title desc">
+<title id="title">Top languages for akahn30</title><desc id="desc">Language mix will be generated from public non-fork repositories by the profile stats GitHub Action.</desc>
+<rect width="600" height="254" rx="18" fill="#F7FCFA"/><rect x="1" y="1" width="598" height="252" rx="17" fill="none" stroke="#B6D9CF"/>
+<text x="24" y="36" fill="#0C8B79" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="750" letter-spacing="2">LANGUAGE MIX / PUBLIC REPOSITORIES</text>
+<text x="576" y="36" text-anchor="end" fill="#56716B" font-family="ui-monospace,Consolas,monospace" font-size="11">DAILY REFRESH</text>
+<rect x="24" y="61" width="552" height="13" rx="6.5" fill="#FFFFFF" stroke="#B6D9CF"/>
+<text x="300" y="145" text-anchor="middle" fill="#102A2D" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">Language data is syncing</text>
+<text x="300" y="173" text-anchor="middle" fill="#56716B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13">The first Action run will populate this card from public repositories.</text>
+</svg>

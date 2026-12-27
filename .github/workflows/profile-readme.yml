@@ -18,6 +18,9 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Validate profile stats generator syntax
+        run: python3 -m py_compile scripts/generate-profile-stats.py
+
       - name: Validate local SVGs and README image references
         run: |
           python3 - <<'PY'
@@ -43,6 +46,10 @@ jobs:
               "assets/identity/zero-card-light.svg",
               "assets/identity/git-panic-card-dark.svg",
               "assets/identity/git-panic-card-light.svg",
+              "assets/stats/github-dark.svg",
+              "assets/stats/github-light.svg",
+              "assets/stats/languages-dark.svg",
+              "assets/stats/languages-light.svg",
           }
           missing = required - all_refs
           if missing:
@@ -54,7 +61,10 @@ jobs:
               if not path.is_relative_to(root) or not path.is_file():
                   raise SystemExit(f"Missing or invalid local image: {source}")
               if path.suffix.lower() == ".svg":
-                  svg = ET.parse(path).getroot()
+                  try:
+                      svg = ET.parse(path).getroot()
+                  except ET.ParseError as error:
+                      raise SystemExit(f"Invalid SVG XML in {source}: {error}") from error
                   if svg.tag != "{http://www.w3.org/2000/svg}svg":
                       raise SystemExit(f"Invalid SVG root: {source}")
                   if "viewBox" not in svg.attrib:
