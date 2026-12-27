@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/clearcut-labs/Prism-Ai">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=1100&color=A78BFA&center=true&vCenter=true&width=640&lines=%3E+building+Prism+AI+%E2%80%94+notes+to+typeset+LaTeX;%3E+local-first+tools+with+zero+cloud+bloat;%3E+Python+%C2%B7+Rust+%C2%B7+TypeScript+%C2%B7+Ollama" alt="Typing terminal prompt">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=680&lines=%3E+founder+%40+Clearcut+Labs+%E2%80%94+local-first+software;%3E+building+Prism+AI+%E2%80%94+notes+to+typeset+LaTeX;%3E+Python+%C2%B7+Rust+%C2%B7+TypeScript+%C2%B7+Ollama+%C2%B7+Tectonic" alt="Typing terminal prompt">
   </a>
 </p>
 
@@ -19,18 +19,22 @@
   <a href="https://dev.to/prismaidev"><img src="https://img.shields.io/badge/Writing-DEV.to-111827?style=flat-square&logo=devdotto" alt="DEV.to"></a>
 </p>
 
+<p align="center">
+  <img src="assets/terminal-demo.svg" width="100%" alt="Clearcut Labs live terminal preview">
+</p>
+
 ---
 
 ## Interactive Terminal
 
-Click any command below to inspect what I'm building.
+Click any command below to inspect my setup, projects, and a hidden Easter egg.
 
 <details open>
   <summary><code>$ whoami</code></summary>
 
   I'm **Aidan** (`@akahn30`), founder of **[Clearcut Labs](https://github.com/clearcut-labs)** — an independent studio building **local-first research, writing, and developer tools**.
 
-  My flagship project is **[Prism AI](https://github.com/clearcut-labs/Prism-Ai)**, a Windows-first workspace that bridges messy research notes and Markdown drafts with a full LaTeX/BibTeX studio, backed by local Ollama models and bring-your-own-key cloud AI.
+  My flagship project is **[Prism AI](https://github.com/clearcut-labs/Prism-Ai)**, a Windows-first workspace that connects Markdown research notes with a full LaTeX/BibTeX studio, backed by local Ollama models and bring-your-own-key cloud AI.
 </details>
 
 <details>
@@ -38,6 +42,7 @@ Click any command below to inspect what I'm building.
 
 ```json
 {
+  "org": "Clearcut Labs (github.com/clearcut-labs)",
   "languages": ["Python", "Rust", "TypeScript", "JavaScript"],
   "local_ai": ["Ollama", "PyTorch", "Hugging Face", "PEFT", "LoRA"],
   "writing_and_typesetting": ["Markdown", "LaTeX", "BibTeX", "Tectonic"],
@@ -51,15 +56,15 @@ Click any command below to inspect what I'm building.
 <details>
   <summary><code>$ ls -la projects/</code></summary>
 
-| Project | Role | Stack | Link |
+| Launchpad | Role | Stack | Quick Link |
 | --- | --- | --- | --- |
-| **Prism AI** | Research chat + LaTeX studio for Windows | JS · Ollama · LaTeX | [clearcut-labs/Prism-Ai](https://github.com/clearcut-labs/Prism-Ai) |
-| **Prism Zero** | Offline candidate generation & rule checks | Python · LoRA | [clearcut-labs/prism-zero](https://github.com/clearcut-labs/prism-zero) |
-| **Prism Git Panic** | Read-only-first Git reflog recovery CLI | Rust | [clearcut-labs/prism-git-panic](https://github.com/clearcut-labs/prism-git-panic) |
-| **FolderPilot** | Review-first desktop file organizer + undo | Python · Tkinter | [akahn30/FolderPilot](https://github.com/akahn30/FolderPilot) |
-| **Web Workspace (`pr`)** | React + Vite browser preview for Prism AI | TypeScript · Vite | [clearcut-labs/pr](https://github.com/clearcut-labs/pr) |
-| **Prism SDK** | TypeScript endpoint URL helper | TypeScript | [clearcut-labs/prism-sdk](https://github.com/clearcut-labs/prism-sdk) |
-| **Prism Docs** | Cross-project documentation index | Markdown | [clearcut-labs/prism-docs](https://github.com/clearcut-labs/prism-docs) |
+| **[Prism AI](https://github.com/clearcut-labs/Prism-Ai)** | Research chat + LaTeX studio for Windows | JS · Ollama · LaTeX | [Releases](https://github.com/clearcut-labs/Prism-Ai/releases) · [Demo](https://clearcut-labs.github.io/Prism-Ai/browser-demo.html) |
+| **[Prism Zero](https://github.com/clearcut-labs/prism-zero)** | Offline candidate generation & rule checks | Python · LoRA | [Quickstart](https://github.com/clearcut-labs/prism-zero#quick-start) |
+| **[Prism Git Panic](https://github.com/clearcut-labs/prism-git-panic)** | Read-only-first Git reflog recovery CLI | Rust | [User guide](https://github.com/clearcut-labs/prism-git-panic/blob/main/docs/guide.md) |
+| **[FolderPilot](https://github.com/akahn30/FolderPilot)** | Review-first desktop file organizer + undo | Python · Tkinter | [Releases](https://github.com/akahn30/FolderPilot/releases/latest) |
+| **[Web Workspace (`pr`)](https://github.com/clearcut-labs/pr)** | React + Vite browser preview for Prism AI | TypeScript · Vite | [Open demo](https://clearcut-labs.github.io/pr/) |
+| **[Prism SDK](https://github.com/clearcut-labs/prism-sdk)** | TypeScript endpoint URL helper | TypeScript | [Usage](https://github.com/clearcut-labs/prism-sdk#usage-example) |
+| **[Prism Docs](https://github.com/clearcut-labs/prism-docs)** | Cross-project documentation index | Markdown | [Handbook](https://github.com/clearcut-labs/prism-docs) |
 
 </details>
 
@@ -67,34 +72,77 @@ Click any command below to inspect what I'm building.
   <summary><code>&gt; ./secret.sh</code></summary>
 
   ```text
-         /\
-        /  \      "Local-first means your notes, your models,
-       /____\      and your git history stay yours."
-      /      \
-     /________\   — Aidan @ Clearcut Labs
+        /       /  \      "Local-first means your notes, your models,
+      /____\      and your git history stay yours."
+     /          /________\   — Aidan @ Clearcut Labs
   ```
 
-  Found the Easter egg! [Drop a note in the guestbook below](#sign-the-guestbook) and say hi.
+  **Achievement unlocked:** You found the Easter egg! [Claim a spot in the guestbook](#sign-the-guestbook) or [make a move in Tic-Tac-Toe](#tic-tac-toe-vs-clearcut-bot).
 
 </details>
 
 ---
 
-## Featured Project
+## Featured Projects
 
-[![Prism Chat browser preview in sample mode](https://raw.githubusercontent.com/clearcut-labs/Prism-Ai/Main/assets/identity/prism-chat-browser-preview.png)](https://clearcut-labs.github.io/Prism-Ai/workspace.html?mode=chat)
-
-**[Prism AI](https://github.com/clearcut-labs/Prism-Ai)** pairs **Prism Chat** (project organization + Markdown notes) with **Prism Studio** (LaTeX papers, presentations, BibTeX citations, and PDF compilation) — runnable locally with Ollama or with your own API key.
-
-> [Try the browser demo](https://clearcut-labs.github.io/Prism-Ai/browser-demo.html) · [Windows releases](https://github.com/clearcut-labs/Prism-Ai/releases) · [First session guide](https://github.com/clearcut-labs/Prism-Ai/blob/Main/docs/first-session.md)
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/clearcut-labs/Prism-Ai">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/identity/prism-card-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/identity/prism-card-light.svg">
+          <img src="assets/identity/prism-card-dark.svg" width="100%" alt="Prism AI">
+        </picture>
+      </a>
+      <br><strong>Prism AI</strong> — Notes to typeset LaTeX on Windows. <a href="https://clearcut-labs.github.io/Prism-Ai/workspace.html?mode=chat">Try demo</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/clearcut-labs/prism-zero">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/identity/zero-card-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/identity/zero-card-light.svg">
+          <img src="assets/identity/zero-card-dark.svg" width="100%" alt="Prism Zero">
+        </picture>
+      </a>
+      <br><strong>Prism Zero</strong> — Offline candidate generation & explicit verifiers. <a href="https://github.com/clearcut-labs/prism-zero#quick-start">Quickstart</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/clearcut-labs/prism-git-panic">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/identity/git-panic-card-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/identity/git-panic-card-light.svg">
+          <img src="assets/identity/git-panic-card-dark.svg" width="100%" alt="Prism Git Panic">
+        </picture>
+      </a>
+      <br><strong>Prism Git Panic</strong> — Read-only-first Rust reflog recovery CLI. <a href="https://github.com/clearcut-labs/prism-git-panic/blob/main/docs/guide.md">Guide</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Playground
+## Interactive Playground
+
+### Tic-Tac-Toe vs. Clearcut Bot
+
+Click any `⬜` square to play **❌** — a GitHub Action records your move, plays **⭕**, and updates the board automatically!
+
+<!-- TICTACTOE:START -->
+**Status:** Your turn (**X**)! Click any open square.
+
+| | Col 0 | Col 1 | Col 2 |
+| :---: | :---: | :---: | :---: |
+| **Row 0** | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:0,0&body=Click+Submit+new+issue+to+place+your+X+at+(0,0)!) | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:0,1&body=Click+Submit+new+issue+to+place+your+X+at+(0,1)!) | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:0,2&body=Click+Submit+new+issue+to+place+your+X+at+(0,2)!) |
+| **Row 1** | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:1,0&body=Click+Submit+new+issue+to+place+your+X+at+(1,0)!) | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:1,1&body=Click+Submit+new+issue+to+place+your+X+at+(1,1)!) | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:1,2&body=Click+Submit+new+issue+to+place+your+X+at+(1,2)!) |
+| **Row 2** | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:2,0&body=Click+Submit+new+issue+to+place+your+X+at+(2,0)!) | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:2,1&body=Click+Submit+new+issue+to+place+your+X+at+(2,1)!) | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:2,2&body=Click+Submit+new+issue+to+place+your+X+at+(2,2)!) |
+
+Scoreboard — **Visitors (X):** 0 · **Bot (O):** 0 · **Draws:** 0 · **[New Game](https://github.com/akahn30/akahn30/issues/new?title=ttt:reset&body=Click+Submit+new+issue+to+start+a+fresh+Tic-Tac-Toe+board!)**
+
+<!-- TICTACTOE_STATE:{"board":["","","","","","","","",""],"wins_x":0,"wins_o":0,"draws":0,"status":"Your turn (X)! Click any open square."} -->
+<!-- TICTACTOE:END -->
 
 ### 1-Click Poll: What do you write technical docs or papers in?
-
-Click **Vote** on any row — a GitHub Action updates the live bars automatically.
 
 <!-- POLL:START -->
 | Stack | Votes | Vote |
@@ -109,7 +157,7 @@ Click **Vote** on any row — a GitHub Action updates the live bars automaticall
 
 ### Sign the Guestbook
 
-Want to leave a note on this profile? **[Sign the guestbook →](https://github.com/akahn30/akahn30/issues/new?title=guestbook:+Hello!&body=Leave+your+message+below+%28keep+it+friendly%29:&labels=guestbook)** (A GitHub Action appends your handle and message automatically.)
+Want to leave a note on this profile? **[Sign the guestbook →](https://github.com/akahn30/akahn30/issues/new?title=guestbook:+Hello!&body=Leave+your+message+below+%28keep+it+friendly%29:&labels=guestbook)**
 
 <!-- GUESTBOOK:START -->
 | Visitor | Note | Date |

@@ -1,0 +1,171 @@
+name: Play Tic-Tac-Toe
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  play-move:
+    if: startsWith(github.event.issue.title, 'ttt:')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Process Tic-Tac-Toe move
+        env:
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, random, re
+
+          user = os.environ["ISSUE_USER"]
+          title = os.environ["ISSUE_TITLE"].strip().lower()
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          state_m = re.search(r"<!-- TICTACTOE_STATE:(\{.*?\}) -->", content)
+          if state_m:
+              state = json.loads(state_m.group(1))
+          else:
+              state = {"board": [""] * 9, "wins_x": 0, "wins_o": 0, "draws": 0, "status": "Your turn (X)! Click any open square."}
+
+          board = state["board"]
+          lines = [(0,1,2),(3,4,5),(6,7,8),(0,3,6),(1,4,7),(2,5,8),(0,4,8),(2,4,6)]
+
+          def winner(b):
+              for a, c, d in lines:
+                  if b[a] and b[a] == b[c] == b[d]:
+                      return b[a]
+              return None
+
+          reply = ""
+          if title == "ttt:reset":
+              board = [""] * 9
+              state["status"] = f"New round started by @{user}! Your turn (**X**)."
+              reply = f"Fresh board started by @{user}! Click any square to play **X**."
+          elif title.startswith("ttt:move:"):
+              coords = title[len("ttt:move:"):].strip()
+              r, c = [int(x) for x in coords.split(",")]
+              idx = r * 3 + c
+              if winner(board) or all(board):
+                  board = [""] * 9
+              if board[idx]:
+                  state["status"] = f"Square ({r},{c}) is already taken! Pick an open square."
+                  reply = f"Square ({r},{c}) was already occupied — pick an open square on the board."
+              else:
+                  board[idx] = "X"
+                  w = winner(board)
+                  if w == "X":
+                      state["wins_x"] += 1
+                      state["status"] = f"@{user} (**X**) wins! Click **New Game** to play again."
+                      reply = f"Nice move, @{user} — **X** wins the round!"
+                  elif all(board):
+                      state["draws"] += 1
+                      state["status"] = "Draw! Click **New Game** to play again."
+                      reply = "It's a draw! Start a new game anytime from the README."
+                  else:
+                      # Bot (O) plays: win if possible, block X, take center, else random
+                      move = None
+                      for mark in ("O", "X"):
+                          for i in range(9):
+                              if not board[i]:
+                                  test = board[:]
+                                  test[i] = mark
+                                  if winner(test) == mark:
+                                      move = i
+                                      break
+                          if move is not None:
+                              break
+                      if move is None and not board[4]:
+                          move = 4
+                      if move is None:
+                          empties = [i for i, v in enumerate(board) if not v]
+                          move = random.choice(empties)
+                      board[move] = "O"
+                      w2 = winner(board)
+                      if w2 == "O":
+                          state["wins_o"] += 1
+                          state["status"] = "Clearcut Bot (**O**) wins! Click **New Game** to rematch."
+                          reply = f"Played your move at ({r},{c}), and Clearcut Bot (**O**) countered at ({move//3},{move%3}) for the win!"
+                      elif all(board):
+                          state["draws"] += 1
+                          state["status"] = "Draw! Click **New Game** to play again."
+                          reply = f"Played ({r},{c}), Clearcut Bot countered at ({move//3},{move%3}) — it's a draw!"
+                      else:
+                          state["status"] = f"@{user} played **X** at ({r},{c}); Bot played **O** at ({move//3},{move%3}). Your move!"
+                          reply = f"Move recorded at ({r},{c})! Clearcut Bot countered at ({move//3},{move%3}). Your turn on the README!"
+          else:
+              raise SystemExit(f"Unsupported ttt command: {title}")
+
+          state["board"] = board
+
+          def cell_md(i):
+              if board[i] == "X":
+                  return "❌"
+              if board[i] == "O":
+                  return "⭕"
+              r, c = divmod(i, 3)
+              url = f"https://github.com/akahn30/akahn30/issues/new?title=ttt:move:{r},{c}&body=Click+Submit+new+issue+to+place+your+X+at+({r},{c})!"
+              return f"[⬜]({url})"
+
+          table = [
+              "| | Col 0 | Col 1 | Col 2 |",
+              "| :---: | :---: | :---: | :---: |",
+              f"| **Row 0** | {cell_md(0)} | {cell_md(1)} | {cell_md(2)} |",
+              f"| **Row 1** | {cell_md(3)} | {cell_md(4)} | {cell_md(5)} |",
+              f"| **Row 2** | {cell_md(6)} | {cell_md(7)} | {cell_md(8)} |",
+          ]
+          reset_url = "https://github.com/akahn30/akahn30/issues/new?title=ttt:reset&body=Click+Submit+new+issue+to+start+a+fresh+Tic-Tac-Toe+board!"
+          block = (
+              f"**Status:** {state['status']}\n\n"
+              + "
+".join(table)
+              + f"\n\nScoreboard — **Visitors (X):** {state['wins_x']} · **Bot (O):** {state['wins_o']} · **Draws:** {state['draws']} · **[New Game]({reset_url})**"
+              + f"\n\n<!-- TICTACTOE_STATE:{json.dumps(state, separators=(',', ':'))} -->"
+          )
+
+          pattern = re.compile(r"(<!-- TICTACTOE:START -->
+)(.*?)(
+<!-- TICTACTOE:END -->)", re.S)
+          new_content, subs = pattern.subn(rf"\g<1>{block}\g<3>", content, count=1)
+          if subs != 1:
+              raise SystemExit("Tic-Tac-Toe markers not found in README.md")
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(new_content)
+          with open("/tmp/ttt_reply.txt", "w", encoding="utf-8") as f:
+              f.write(reply)
+          EOF
+
+      - name: Commit and push board update
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --staged --quiet || (git commit -m "chore(ttt): move from @${{ github.event.issue.user.login }}" && git push)
+
+      - name: Reply and close issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const body = fs.readFileSync('/tmp/ttt_reply.txt', 'utf8');
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body
+            });
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed'
+            });

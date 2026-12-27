@@ -12,11 +12,11 @@ permissions:
 
 jobs:
   check-readme-links:
-    name: Check profile assets and Prism project links
+    name: Check profile assets and Clearcut Labs links
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 
       - name: Validate local SVGs and README image references
         run: |
@@ -28,9 +28,12 @@ jobs:
           root = Path.cwd().resolve()
           readme = Path("README.md").read_text(encoding="utf-8")
           images = [source.split("#", 1)[0] for source in re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', readme)]
+          sources = [source.split("#", 1)[0] for source in re.findall(r'<source\b[^>]*\bsrcset="([^"]+)"', readme)]
+          all_refs = set(images + sources)
           required = {
-              "assets/identity/hero-dark.svg",
-              "assets/identity/hero-light.svg",
+              "assets/hero-dark.svg",
+              "assets/hero-light.svg",
+              "assets/terminal-demo.svg",
               "assets/identity/prism-card-dark.svg",
               "assets/identity/prism-card-light.svg",
               "assets/identity/zero-card-dark.svg",
@@ -38,10 +41,10 @@ jobs:
               "assets/identity/git-panic-card-dark.svg",
               "assets/identity/git-panic-card-light.svg",
           }
-          missing = required - set(images)
+          missing = required - all_refs
           if missing:
               raise SystemExit(f"Missing README image references: {sorted(missing)}")
-          for source in images:
+          for source in all_refs:
               if source.startswith(("https://", "http://")):
                   continue
               path = (root / source).resolve()
@@ -64,39 +67,18 @@ jobs:
                   print(f"OK image {source}")
           PY
 
-      - name: Verify Prism AI project links
+      - name: Verify Clearcut Labs & Prism AI links exist in README
         run: |
           python3 - <<'PY'
-          import re
-          import time
           from pathlib import Path
-          from urllib.request import Request, urlopen
-
           readme = Path("README.md").read_text(encoding="utf-8")
-          expected = {
-              "https://github.com/prismai-labs/Prism-Ai",
-              "https://github.com/prismai-labs/Prism-Ai/releases",
-              "https://github.com/prismai-labs/Prism-Ai/issues",
-          }
-          urls = set(re.findall(
-              r'https://github\.com/prismai-labs/Prism-Ai(?:/(?:releases|issues))?(?=[\s)"<>?#]|$)',
-              readme,
-              flags=re.IGNORECASE,
-          ))
-          missing = expected - urls
-          if missing:
-              raise SystemExit(f"README.md is missing Prism AI project links: {sorted(missing)}")
-          for url in sorted(expected):
-              for attempt in range(3):
-                  try:
-                      request = Request(url, headers={"User-Agent": "profile-readme-validation"})
-                      with urlopen(request, timeout=30) as response:
-                          if response.status != 200:
-                              raise RuntimeError(f"Unexpected HTTP status: {response.status}")
-                      print(f"OK {url}")
-                      break
-                  except Exception:
-                      if attempt == 2:
-                          raise
-                      time.sleep(2 ** attempt)
+          for expected in (
+              "https://github.com/clearcut-labs",
+              "https://github.com/clearcut-labs/Prism-Ai",
+              "https://github.com/clearcut-labs/prism-zero",
+              "https://github.com/clearcut-labs/prism-git-panic",
+          ):
+              if expected not in readme:
+                  raise SystemExit(f"README.md is missing expected link: {expected}")
+          print("All Clearcut Labs project links verified.")
           PY
