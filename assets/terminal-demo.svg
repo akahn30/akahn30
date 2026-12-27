@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="860" height="250" role="img" aria-label="Clearcut Labs interactive terminal preview">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#13192b"/>
+    </linearGradient>
+    <style>
+      .line { opacity: 0; animation: fadeIn 0.4s ease forwards; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13.5px; }
+      .l1 { animation-delay: 0.2s; }
+      .l2 { animation-delay: 0.9s; }
+      .l3 { animation-delay: 1.7s; }
+      .l4 { animation-delay: 2.5s; }
+      .l5 { animation-delay: 3.3s; }
+      .l6 { animation-delay: 4.1s; }
+      .cursor { animation: blink 1s step-end infinite; }
+      @keyframes fadeIn { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    </style>
+  </defs>
+  <rect width="860" height="250" rx="14" fill="url(#termBg)" stroke="#30363d" stroke-width="1.5"/>
+  <circle cx="28" cy="24" r="5.5" fill="#ff5f56"/>
+  <circle cx="48" cy="24" r="5.5" fill="#ffbd2e"/>
+  <circle cx="68" cy="24" r="5.5" fill="#27c93f"/>
+  <text x="430" y="28" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12">aidan@clearcut-labs:~/workspace — zsh</text>
+  <line x1="0" y1="44" x2="860" y2="44" stroke="#30363d" stroke-width="1"/>
+
+  <text x="28" y="76" fill="#a78bfa" class="line l1">$ clearcut status --all</text>
+  <text x="28" y="102" fill="#e2e8f0" class="line l2">  [Prism AI]       Windows Chat + LaTeX Studio (v3.2.0)   [local Ollama + BYOK]</text>
+  <text x="28" y="128" fill="#38bdf8" class="line l3">  [Prism Zero]     Offline candidate generator + verifiers [Python · LoRA]</text>
+  <text x="28" y="154" fill="#fb923c" class="line l4">  [Git Panic]      Read-only-first reflog recovery CLI     [Rust]</text>
+  <text x="28" y="180" fill="#34d399" class="line l5">  [FolderPilot]    Review-first desktop organizer + undo   [Python · Tkinter]</text>
+  <text x="28" y="214" fill="#94a3b8" class="line l6">$ ready. Scroll down to play Tic-Tac-Toe, vote in the poll, or sign the guestbook.<tspan class="cursor" fill="#a78bfa">_</tspan></text>
+</svg>
