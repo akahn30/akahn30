@@ -169,10 +169,24 @@
 
 <p align="center"><sub>These cards are generated from public repository data and refreshed daily by GitHub Actions. They are stored in this repository, so the README does not rely on an external stats-image service.</sub></p>
 
+## Contribution Activity & Commit Streaks
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akahn30/akahn30/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akahn30/akahn30/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/akahn30/akahn30/output/github-contribution-grid-snake-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/github-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stats/github-light.svg">
+    <img alt="GitHub contribution totals, total commits, current streak, and longest streak for akahn30" src="assets/stats/github-dark.svg" width="100%">
   </picture>
 </p>
+
+<p align="center">
+  <a href="https://github.com/akahn30?tab=overview">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akahn30/akahn30/output/github-contribution-grid-snake-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akahn30/akahn30/output/github-contribution-grid-snake.svg">
+      <img alt="Animated GitHub contribution snake showing the contribution calendar for akahn30" src="https://raw.githubusercontent.com/akahn30/akahn30/output/github-contribution-grid-snake-dark.svg" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center"><sub>The contribution snake is regenerated daily and whenever the main branch is updated. Commit totals and streaks are refreshed by the profile telemetry workflow.</sub></p>
