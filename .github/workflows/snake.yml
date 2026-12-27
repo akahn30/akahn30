@@ -24,6 +24,25 @@ jobs:
             dist/github-contribution-grid-snake.svg?color_snake=%230F766E&color_dots=%23EDF7F5,%23CDEFE7,%239AE2D1,%2355CBB3,%23218F7D
             dist/github-contribution-grid-snake-dark.svg?color_snake=%23B8FFF0&color_dots=%230D1724,%23152B38,%231B5962,%232E9C91,%2372E8CE
 
+      - name: Add glow and a crisp edge to the snake
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          style = ".s{filter:drop-shadow(0 0 3px var(--cs)) drop-shadow(0 0 7px var(--cs));stroke:rgba(236,255,249,.82);stroke-width:1px;stroke-linejoin:round}"
+          for path in (
+              Path("dist/github-contribution-grid-snake.svg"),
+              Path("dist/github-contribution-grid-snake-dark.svg"),
+          ):
+              content = path.read_text(encoding="utf-8")
+              if "</style>" not in content or ".s{" not in content:
+                  raise SystemExit(f"Unexpected snake SVG structure: {path}")
+              content = content.replace("</style>", style + "</style>", 1)
+              path.write_text(content, encoding="utf-8")
+              print(f"Enhanced {path}")
+
+          PY
+
       - name: Push snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
