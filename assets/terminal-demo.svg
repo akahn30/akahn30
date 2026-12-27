@@ -7,10 +7,10 @@
     <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
     <style>
       .mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
-      .row{opacity:0;animation:reveal .55s ease forwards}
-      .r1{animation-delay:.2s}.r2{animation-delay:.8s}.r3{animation-delay:1.4s}.r4{animation-delay:2s}.r5{animation-delay:2.6s}
+      .row{opacity:1}
+      
       .cursor{animation:blink 1s steps(2,end) infinite}
-      @keyframes reveal{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+      
       @keyframes blink{50%{opacity:0}}
     </style>
   </defs>
