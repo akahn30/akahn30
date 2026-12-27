@@ -112,7 +112,7 @@ def collect_contributions() -> dict[str, int]:
     if not token:
         raise RuntimeError("GITHUB_TOKEN is required for contribution telemetry.")
     today = dt.datetime.now(dt.timezone.utc).date()
-    start = dt.date(2000, 1, 1)
+    start = today - dt.timedelta(days=365)
     query = """
     query($login: String!, $from: DateTime!, $to: DateTime!) {
       user(login: $login) {
@@ -176,8 +176,10 @@ def collect_contributions() -> dict[str, int]:
     for day in sorted(days):
         run = run + 1 if days[day] > 0 else 0
         longest = max(longest, run)
+    search_commits = api_get(f"{API}/search/commits?q=author:{USERNAME}&per_page=1")
     return {
-        "commits": int(collection.get("totalCommitContributions") or 0),
+        "commits": int(search_commits.get("total_count") or 0),
+        "commits_last_12_months": int(collection.get("totalCommitContributions") or 0),
         "contributions": int(calendar.get("totalContributions") or 0),
         "current_streak": current,
         "longest_streak": longest,
@@ -225,7 +227,8 @@ def render_stats(theme: str, public_repos: int, stars: int, followers: int, cont
         ("STARS", f"{stars:,}"),
         ("FOLLOWERS", f"{followers:,}"),
         ("TOTAL COMMITS", f"{contributions['commits']:,}"),
-        ("CONTRIBUTIONS", f"{contributions['contributions']:,}"),
+        ("COMMITS / 12 MO", f"{contributions['commits_last_12_months']:,}"),
+        ("CONTRIBUTIONS / 12 MO", f"{contributions['contributions']:,}"),
         ("CURRENT STREAK", f"{contributions['current_streak']}d"),
     ]
     parts = [svg_start(
