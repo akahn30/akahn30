@@ -341,7 +341,7 @@ def main() -> None:
             "stars": stars,
             "followers": followers,
             **contributions,
-        }, indent=2) + "\\n",
+        }, indent=2) + "\n",
         encoding="utf-8",
     )
     print(
