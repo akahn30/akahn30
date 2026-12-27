@@ -34,6 +34,8 @@ jobs:
               "assets/hero-dark.svg",
               "assets/hero-light.svg",
               "assets/terminal-demo.svg",
+              "assets/workflow-motion.svg",
+              "assets/ship-loop.svg",
               "assets/identity/prism-card-dark.svg",
               "assets/identity/prism-card-light.svg",
               "assets/identity/zero-card-dark.svg",

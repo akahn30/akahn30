@@ -27,7 +27,7 @@
 
 ## Interactive Terminal
 
-Click any command below to inspect my setup, projects, and a hidden Easter egg.
+Open a command to explore my setup, projects, and a small Easter egg.
 
 <details open>
   <summary><code>$ whoami</code></summary>
@@ -77,7 +77,7 @@ Click any command below to inspect my setup, projects, and a hidden Easter egg.
      /          /________\   — Aidan @ Clearcut Labs
   ```
 
-  **Achievement unlocked:** You found the Easter egg! [Claim a spot in the guestbook](#sign-the-guestbook) or [make a move in Tic-Tac-Toe](#tic-tac-toe-vs-clearcut-bot).
+  **Achievement unlocked:** You found the Easter egg! Leave a note in the guestbook below.
 
 </details>
 
@@ -122,38 +122,24 @@ Click any command below to inspect my setup, projects, and a hidden Easter egg.
 
 ---
 
-## Interactive Playground
+## Workflow in Motion
 
-### Tic-Tac-Toe vs. Clearcut Bot
+<p align="center">
+  <img src="assets/workflow-motion.svg" width="100%" alt="Animated Clearcut Labs workflow from research to finished work">
+</p>
 
-Click any `⬜` square to play **❌** — a GitHub Action records your move, plays **⭕**, and updates the board automatically!
+<p align="center">
+  <strong>From first question to finished work.</strong><br>
+  Explore ideas, organize the signal, build with focus, then ship something useful.
+</p>
 
-<!-- TICTACTOE:START -->
-**Status:** Your turn (**X**)! Click any open square.
+<p align="center">
+  <img src="assets/ship-loop.svg" width="100%" alt="Animated build, test, verify, and ship loop">
+</p>
 
-| | Col 0 | Col 1 | Col 2 |
-| :---: | :---: | :---: | :---: |
-| **Row 0** | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:0,0&body=Click+Submit+new+issue+to+place+your+X+at+(0,0)!) | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:0,1&body=Click+Submit+new+issue+to+place+your+X+at+(0,1)!) | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:0,2&body=Click+Submit+new+issue+to+place+your+X+at+(0,2)!) |
-| **Row 1** | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:1,0&body=Click+Submit+new+issue+to+place+your+X+at+(1,0)!) | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:1,1&body=Click+Submit+new+issue+to+place+your+X+at+(1,1)!) | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:1,2&body=Click+Submit+new+issue+to+place+your+X+at+(1,2)!) |
-| **Row 2** | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:2,0&body=Click+Submit+new+issue+to+place+your+X+at+(2,0)!) | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:2,1&body=Click+Submit+new+issue+to+place+your+X+at+(2,1)!) | [⬜](https://github.com/akahn30/akahn30/issues/new?title=ttt:move:2,2&body=Click+Submit+new+issue+to+place+your+X+at+(2,2)!) |
-
-Scoreboard — **Visitors (X):** 0 · **Bot (O):** 0 · **Draws:** 0 · **[New Game](https://github.com/akahn30/akahn30/issues/new?title=ttt:reset&body=Click+Submit+new+issue+to+start+a+fresh+Tic-Tac-Toe+board!)**
-
-<!-- TICTACTOE_STATE:{"board":["","","","","","","","",""],"wins_x":0,"wins_o":0,"draws":0,"status":"Your turn (X)! Click any open square."} -->
-<!-- TICTACTOE:END -->
-
-### 1-Click Poll: What do you write technical docs or papers in?
-
-<!-- POLL:START -->
-| Stack | Votes | Vote |
-| --- | --- | --- |
-| **LaTeX / Tectonic** | `███████░░░░░░░` **50%** (1) | [Vote](https://github.com/akahn30/akahn30/issues/new?title=poll:latex&body=Just+click+Submit+new+issue+to+cast+your+vote!) |
-| **Markdown + Pandoc** | `███████░░░░░░░` **50%** (1) | [Vote](https://github.com/akahn30/akahn30/issues/new?title=poll:markdown&body=Just+click+Submit+new+issue+to+cast+your+vote!) |
-| **Typst** | `░░░░░░░░░░░░░░` **0%** (0) | [Vote](https://github.com/akahn30/akahn30/issues/new?title=poll:typst&body=Just+click+Submit+new+issue+to+cast+your+vote!) |
-| **Notion / Google Docs** | `░░░░░░░░░░░░░░` **0%** (0) | [Vote](https://github.com/akahn30/akahn30/issues/new?title=poll:docs&body=Just+click+Submit+new+issue+to+cast+your+vote!) |
-
-<!-- POLL_DATA:{"latex":1,"markdown":1,"typst":0,"docs":0} -->
-<!-- POLL:END -->
+<p align="center">
+  <sub>Small, focused steps. Visible progress. Review before release.</sub>
+</p>
 
 ### Sign the Guestbook
 

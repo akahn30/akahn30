@@ -1,33 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="860" height="250" role="img" aria-label="Clearcut Labs interactive terminal preview">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 270" width="1000" height="270" role="img" aria-labelledby="title desc">
+  <title id="title">Clearcut Labs project terminal</title>
+  <desc id="desc">An animated terminal showing the Clearcut Labs project stack coming online.</desc>
   <defs>
-    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1020"/>
-      <stop offset="100%" stop-color="#13192b"/>
-    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#141d31"/></linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8affd4"/><stop offset="1" stop-color="#43c8ff"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
     <style>
-      .line { opacity: 0; animation: fadeIn 0.4s ease forwards; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13.5px; }
-      .l1 { animation-delay: 0.2s; }
-      .l2 { animation-delay: 0.9s; }
-      .l3 { animation-delay: 1.7s; }
-      .l4 { animation-delay: 2.5s; }
-      .l5 { animation-delay: 3.3s; }
-      .l6 { animation-delay: 4.1s; }
-      .cursor { animation: blink 1s step-end infinite; }
-      @keyframes fadeIn { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
-      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+      .mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+      .row{opacity:0;animation:reveal .55s ease forwards}
+      .r1{animation-delay:.2s}.r2{animation-delay:.8s}.r3{animation-delay:1.4s}.r4{animation-delay:2s}.r5{animation-delay:2.6s}
+      .cursor{animation:blink 1s steps(2,end) infinite}
+      @keyframes reveal{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+      @keyframes blink{50%{opacity:0}}
     </style>
   </defs>
-  <rect width="860" height="250" rx="14" fill="url(#termBg)" stroke="#30363d" stroke-width="1.5"/>
-  <circle cx="28" cy="24" r="5.5" fill="#ff5f56"/>
-  <circle cx="48" cy="24" r="5.5" fill="#ffbd2e"/>
-  <circle cx="68" cy="24" r="5.5" fill="#27c93f"/>
-  <text x="430" y="28" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12">aidan@clearcut-labs:~/workspace — zsh</text>
-  <line x1="0" y1="44" x2="860" y2="44" stroke="#30363d" stroke-width="1"/>
-
-  <text x="28" y="76" fill="#a78bfa" class="line l1">$ clearcut status --all</text>
-  <text x="28" y="102" fill="#e2e8f0" class="line l2">  [Prism AI]       Windows Chat + LaTeX Studio (v3.2.0)   [local Ollama + BYOK]</text>
-  <text x="28" y="128" fill="#38bdf8" class="line l3">  [Prism Zero]     Offline candidate generator + verifiers [Python · LoRA]</text>
-  <text x="28" y="154" fill="#fb923c" class="line l4">  [Git Panic]      Read-only-first reflog recovery CLI     [Rust]</text>
-  <text x="28" y="180" fill="#34d399" class="line l5">  [FolderPilot]    Review-first desktop organizer + undo   [Python · Tkinter]</text>
-  <text x="28" y="214" fill="#94a3b8" class="line l6">$ ready. Scroll down to play Tic-Tac-Toe, vote in the poll, or sign the guestbook.<tspan class="cursor" fill="#a78bfa">_</tspan></text>
+  <rect width="1000" height="270" rx="18" fill="url(#bg)" stroke="#34445e" stroke-width="1.5"/>
+  <path d="M0 48H1000" stroke="#34445e"/>
+  <circle cx="29" cy="25" r="6" fill="#ff625b"/><circle cx="50" cy="25" r="6" fill="#ffbd4a"/><circle cx="71" cy="25" r="6" fill="#43d17d"/>
+  <text x="500" y="30" text-anchor="middle" fill="#91a2bb" class="mono" font-size="12">aidan@clearcut-labs · ~/projects</text>
+  <circle cx="950" cy="25" r="4" fill="#8affd4" filter="url(#glow)"><animate attributeName="opacity" values="1;.35;1" dur="1.8s" repeatCount="indefinite"/></circle>
+  <text x="34" y="82" fill="#8affd4" class="mono" font-size="15">$ clearcut status --all</text>
+  <g class="mono" font-size="14">
+    <text class="row r1" x="34" y="113" fill="#e7edf7">[online]</text><text class="row r1" x="132" y="113" fill="#8affd4">Prism AI</text><text class="row r1" x="270" y="113" fill="#a9b8ce">Research workspace · Chat + LaTeX Studio</text>
+    <text class="row r2" x="34" y="145" fill="#e7edf7">[ready ]</text><text class="row r2" x="132" y="145" fill="#43c8ff">Prism Zero</text><text class="row r2" x="270" y="145" fill="#a9b8ce">Offline generation · explicit verification</text>
+    <text class="row r3" x="34" y="177" fill="#e7edf7">[safe  ]</text><text class="row r3" x="132" y="177" fill="#ffbd7a">Git Panic</text><text class="row r3" x="270" y="177" fill="#a9b8ce">Read-only-first Git recovery · Rust</text>
+    <text class="row r4" x="34" y="209" fill="#e7edf7">[ready ]</text><text class="row r4" x="132" y="209" fill="#a7f3d0">FolderPilot</text><text class="row r4" x="270" y="209" fill="#a9b8ce">Review-first file organizer · Python</text>
+  </g>
+  <text x="34" y="244" fill="url(#mint)" class="mono row r5" font-size="14" font-weight="700">$ build · test · verify · ship<tspan class="cursor">_</tspan></text>
 </svg>
