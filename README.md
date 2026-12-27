@@ -7,39 +7,61 @@
 </p>
 
 <p align="center">
+  <strong>Building thoughtful tools for research, writing, and developers.</strong>
+</p>
+
+<p align="center">
   <a href="https://github.com/clearcut-labs">Clearcut Labs</a> ·
   <a href="https://github.com/clearcut-labs/Prism-Ai">Prism AI</a> ·
   <a href="https://clearcut-labs.github.io/Prism-Ai/">Live demo</a> ·
   <a href="https://dev.to/prismaidev">DEV.to</a>
 </p>
 
+<p align="center">
+  <a href="#about">About</a> ·
+  <a href="#selected-work">Selected work</a> ·
+  <a href="#in-motion">In motion</a> ·
+  <a href="#github-activity">GitHub activity</a> ·
+  <a href="#contributions">Contributions</a> ·
+  <a href="#connect">Connect</a>
+</p>
+
+---
+
 ## About
 
 I build local-first research, writing, and developer tools at **[Clearcut Labs](https://github.com/clearcut-labs)**. My current focus is **[Prism AI](https://github.com/clearcut-labs/Prism-Ai)**, a Windows workspace that brings research notes, LaTeX, BibTeX, and AI-assisted writing into one place.
+
+I care about building software that feels considered: useful workflows, clear interfaces, transparent limitations, and tools that give people control over their work.
 
 ## Selected work
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <strong><a href="https://github.com/clearcut-labs/Prism-Ai">Prism AI</a></strong>
+      <a href="https://github.com/clearcut-labs/Prism-Ai"><img src="assets/prism-card.svg" width="100%" alt="Prism AI project card"></a>
+      <h3><a href="https://github.com/clearcut-labs/Prism-Ai">Prism AI</a></h3>
       <p>A research and writing workspace that connects notes, references, and typeset documents.</p>
-      <sub><a href="https://github.com/clearcut-labs/Prism-Ai">Repository</a> · <a href="https://clearcut-labs.github.io/Prism-Ai/">Live demo</a></sub>
+      <p><sub><a href="https://github.com/clearcut-labs/Prism-Ai">Repository</a> · <a href="https://clearcut-labs.github.io/Prism-Ai/">Live demo</a></sub></p>
     </td>
     <td width="33%" valign="top">
-      <strong><a href="https://github.com/clearcut-labs/prism-zero">Prism Zero</a></strong>
+      <a href="https://github.com/clearcut-labs/prism-zero"><img src="assets/prism-zero-card.svg" width="100%" alt="Prism Zero project card"></a>
+      <h3><a href="https://github.com/clearcut-labs/prism-zero">Prism Zero</a></h3>
       <p>Offline candidate generation with explicit verification.</p>
-      <sub><a href="https://github.com/clearcut-labs/prism-zero#quick-start">Quick start</a></sub>
+      <p><sub><a href="https://github.com/clearcut-labs/prism-zero#quick-start">Quick start</a></sub></p>
     </td>
     <td width="33%" valign="top">
-      <strong><a href="https://github.com/clearcut-labs/prism-git-panic">Prism Git Panic</a></strong>
+      <a href="https://github.com/clearcut-labs/prism-git-panic"><img src="assets/git-panic-card.svg" width="100%" alt="Prism Git Panic project card"></a>
+      <h3><a href="https://github.com/clearcut-labs/prism-git-panic">Prism Git Panic</a></h3>
       <p>Read-only-first Rust tooling for Git reflog recovery.</p>
-      <sub><a href="https://github.com/clearcut-labs/prism-git-panic/blob/main/docs/guide.md">Guide</a></sub>
+      <p><sub><a href="https://github.com/clearcut-labs/prism-git-panic/blob/main/docs/guide.md">Guide</a></sub></p>
     </td>
   </tr>
 </table>
 
 ## In motion
+
+A look at how I approach building: explore a problem, organize the moving parts, build carefully, then ship something people can use.
 
 <p align="center">
   <img src="assets/workflow-motion.svg" width="100%" alt="Animated workflow from exploration through organizing and building to shipping">
@@ -50,6 +72,10 @@ I build local-first research, writing, and developer tools at **[Clearcut Labs](
 </p>
 
 ## GitHub activity
+
+<p align="center">
+  <sub>Live profile graphics are provided by the repository's generated SVG assets. If a remote statistic service is unavailable, the rest of this profile remains usable.</sub>
+</p>
 
 <table>
   <tr>
@@ -68,6 +94,15 @@ I build local-first research, writing, and developer tools at **[Clearcut Labs](
       </picture>
     </td>
   </tr>
+  <tr>
+    <td colspan="2">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/stats/streak-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="assets/stats/streak-light.svg">
+        <img src="assets/stats/streak-dark.svg" width="100%" alt="GitHub contribution streak statistics">
+      </picture>
+    </td>
+  </tr>
 </table>
 
 ## Contributions
@@ -80,4 +115,17 @@ I build local-first research, writing, and developer tools at **[Clearcut Labs](
       <img src="https://raw.githubusercontent.com/akahn30/akahn30/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake for akahn30">
     </picture>
   </a>
+</p>
+
+## Connect
+
+<p align="center">
+  <a href="https://github.com/clearcut-labs">Clearcut Labs</a> ·
+  <a href="https://github.com/clearcut-labs/Prism-Ai">Prism AI</a> ·
+  <a href="https://clearcut-labs.github.io/Prism-Ai/">Try the browser demo</a> ·
+  <a href="https://dev.to/prismaidev">Read on DEV.to</a>
+</p>
+
+<p align="center">
+  <sub>Thanks for stopping by. Explore a project, try the demo, or follow along as the work evolves.</sub>
 </p>
