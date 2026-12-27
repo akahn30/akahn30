@@ -46,21 +46,11 @@ jobs:
               "assets/hero-dark.svg",
               "assets/hero-light.svg",
               "assets/workflow-motion.svg",
-              "assets/ship-loop.svg",
               "assets/signal-orbit.svg",
-              "assets/focus-grid.svg",
-              "assets/identity/prism-card-dark.svg",
-              "assets/identity/prism-card-light.svg",
-              "assets/identity/zero-card-dark.svg",
-              "assets/identity/zero-card-light.svg",
-              "assets/identity/git-panic-card-dark.svg",
-              "assets/identity/git-panic-card-light.svg",
               "assets/stats/github-dark.svg",
               "assets/stats/github-light.svg",
               "assets/stats/languages-dark.svg",
               "assets/stats/languages-light.svg",
-              "assets/stats/streak-dark.svg",
-              "assets/stats/streak-light.svg",
           }
           missing = required - all_refs
           if missing:

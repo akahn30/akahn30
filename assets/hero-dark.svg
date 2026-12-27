@@ -1,40 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
-  <title id="title">Aidan, founder at Clearcut Labs</title>
-  <desc id="desc">Aidan's developer profile with the Clearcut Labs C mark and a concise overview of his work in research, writing, and local AI.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071219"/><stop offset="1" stop-color="#102A31"/></linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#54EBCB"/><stop offset="1" stop-color="#9BFFE5"/></linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".045"/></pattern>
-    <radialGradient id="glow"><stop stop-color="#54EBCB" stop-opacity=".16"/><stop offset="1" stop-color="#54EBCB" stop-opacity="0"/></radialGradient>
-  </defs>
-  <rect width="900" height="220" rx="16" fill="url(#bg)"/>
-  <rect width="900" height="220" rx="16" fill="url(#grid)"/>
-  <rect x="1" y="1" width="898" height="218" rx="15" fill="none" stroke="#28675D" stroke-width="1.5"/>
-  <rect x="0" y="0" width="900" height="48" rx="16" fill="#0B2026" opacity=".5"/>
-  <path d="M0 48H900" stroke="#28675D"/>
-  <circle cx="32" cy="28" r="6" fill="#FF6B66"/><circle cx="52" cy="28" r="6" fill="#F6C65B"/><circle cx="72" cy="28" r="6" fill="#54EBCB"/>
-  <text x="450" y="32" text-anchor="middle" fill="#92AAA5" font-family="ui-monospace,Consolas,monospace" font-size="12">aidan@clearcut-labs ~ studio</text>
-  <ellipse cx="114" cy="124" rx="92" ry="82" fill="url(#glow)"/>
-  <g transform="translate(46 61) scale(.27)"><g>
-  <path d="M256 42 438 147v49L256 91 116 172v168l140 81 182-105v49L256 470 68 362V150Z" fill="#54EBCB"/>
-  <path d="m116 320 68-39v30l72 41 96-55 86 19-182 105-140-81Z" fill="#F4FBF8"/>
-  <path d="m184 231 72-41 96 55v52l-96 55-72-41Z" fill="#07141B"/>
-  <path d="m184 231 72-41 96 55-66 38-30-17-72 41Z" fill="#118F7A"/>
-  <path d="m352 245 86-49v120l-86-19Z" fill="#07141B"/>
-</g></g>
-  <text x="225" y="105" fill="#F4FBF8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="-1">Aidan</text>
-  <text x="345" y="105" fill="url(#accent)" font-family="ui-monospace,Consolas,monospace" font-size="19" font-weight="650">@akahn30</text>
-  <text x="225" y="138" fill="#C7DDD6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16.5">Founder at Clearcut Labs · Building Prism AI and local-first tools</text>
-  <g font-family="ui-monospace,Consolas,monospace" font-size="11.5" font-weight="650">
-    <rect x="225" y="163" width="105" height="26" rx="13" fill="#0D2928" stroke="#28675D"/>
-    <text x="277.5" y="180" text-anchor="middle" fill="#9BFFE5">PYTHON · RUST</text>
-    <rect x="340" y="163" width="118" height="26" rx="13" fill="#0D2928" stroke="#28675D"/>
-    <text x="399" y="180" text-anchor="middle" fill="#9BFFE5">TYPESCRIPT</text>
-    <rect x="468" y="163" width="148" height="26" rx="13" fill="#0D2928" stroke="#28675D"/>
-    <text x="542" y="180" text-anchor="middle" fill="#9BFFE5">LOCAL AI · LATEX</text>
-  </g>
-  <path d="M680 70h168" stroke="#28675D" stroke-opacity=".55"/>
-  <text x="848" y="92" text-anchor="end" fill="#92AAA5" font-family="ui-monospace,Consolas,monospace" font-size="10" letter-spacing="1.6">CLEARCUT LABS</text>
-  <path d="M680 151h168" stroke="#28675D" stroke-opacity=".35"/>
-  <circle cx="700" cy="151" r="3" fill="#54EBCB"/><circle cx="720" cy="151" r="3" fill="#54EBCB" opacity=".6"/><circle cx="740" cy="151" r="3" fill="#54EBCB" opacity=".3"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+<title id="title">Aidan, founder at Clearcut Labs</title><desc id="desc">A clean introduction to Aidan and his work on Prism AI, local-first research, writing, and developer tools.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08131F"/><stop offset=".55" stop-color="#10243A"/><stop offset="1" stop-color="#111C31"/></linearGradient><linearGradient id="accent"><stop stop-color="#77E7D3"/><stop offset="1" stop-color="#80BDF4"/></linearGradient><radialGradient id="aura"><stop stop-color="#4FD9C0" stop-opacity=".18"/><stop offset="1" stop-color="#4FD9C0" stop-opacity="0"/></radialGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#C8E6F2" stroke-opacity=".035"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="248" rx="20" fill="url(#bg)" stroke="#284B60" stroke-width="1.5"/><rect x="2" y="2" width="1196" height="246" rx="19" fill="url(#grid)"/><ellipse cx="1015" cy="128" rx="250" ry="175" fill="url(#aura)"/>
+<path d="M720 206C825 82 930 52 1060 84S1163 167 1190 119M768 239C865 141 947 121 1055 142S1151 211 1193 174" fill="none" stroke="#65CDBF" stroke-opacity=".2" stroke-width="1.2"/>
+<g fill="none" stroke="#6ACFC4" stroke-opacity=".25"><ellipse cx="1010" cy="130" rx="142" ry="82" transform="rotate(-24 1010 130)"/><ellipse cx="1010" cy="130" rx="105" ry="57" transform="rotate(32 1010 130)" stroke="#80BDF4" stroke-opacity=".3"/></g>
+<circle cx="1010" cy="130" r="43" fill="#0B1A29" stroke="#6FDCCB" stroke-width="1.5"/><circle cx="1010" cy="130" r="33" fill="none" stroke="#6FDCCB" stroke-opacity=".35" stroke-dasharray="2 6"/><path d="M1026 100A35 35 0 1 0 1026 160" fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round"/>
+<circle r="4" fill="#BDF9EF"><animateMotion dur="13s" repeatCount="indefinite" path="M868 130a142 82 -24 1 0 284 0a142 82 -24 1 0 -284 0"/></animateMotion></circle><circle cx="900" cy="66" r="2.2" fill="#93C7F1" opacity=".8"/><circle cx="1132" cy="190" r="2" fill="#79DECE" opacity=".7"/>
+<text x="72" y="57" fill="#7EDCCD" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="2.2">INDEPENDENT BUILDER / SOFTWARE &amp; RESEARCH</text>
+<text x="69" y="128" fill="#F3F8FC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="780" letter-spacing="-2">Aidan</text><text x="259" y="127" fill="url(#accent)" font-family="ui-monospace,Consolas,monospace" font-size="22" font-weight="650">@akahn30</text>
+<text x="72" y="165" fill="#D0E0EB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Founder at Clearcut Labs. Building Prism AI and local-first tools.</text>
+<g font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="650"><rect x="72" y="190" width="81" height="26" rx="13" fill="#102D36" stroke="#315D69"/><text x="112.5" y="207" fill="#A9EDE0" text-anchor="middle">PYTHON</text><rect x="162" y="190" width="64" height="26" rx="13" fill="#102D36" stroke="#315D69"/><text x="194" y="207" fill="#A9EDE0" text-anchor="middle">RUST</text><rect x="235" y="190" width="105" height="26" rx="13" fill="#102D36" stroke="#315D69"/><text x="287.5" y="207" fill="#A9EDE0" text-anchor="middle">TYPESCRIPT</text><rect x="349" y="190" width="91" height="26" rx="13" fill="#102D36" stroke="#315D69"/><text x="394.5" y="207" fill="#A9EDE0" text-anchor="middle">LOCAL AI</text></g>
+<text x="1160" y="222" text-anchor="end" fill="#7F9BAC" font-family="ui-monospace,Consolas,monospace" font-size="10" letter-spacing="1.8">CLEARCUT LABS</text></svg>
