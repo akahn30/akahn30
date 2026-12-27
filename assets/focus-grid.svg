@@ -1,63 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
-  <title id="title">Clearcut Labs quality pulse</title>
-  <desc id="desc">Animated signals, review gates, and release checks across the build pipeline.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071219"/><stop offset="1" stop-color="#101F30"/></linearGradient>
-    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#54EBCB" stop-opacity="0"/><stop offset=".5" stop-color="#54EBCB" stop-opacity=".25"/><stop offset="1" stop-color="#54EBCB" stop-opacity="0"/></linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#86B7B2" stroke-opacity=".05"/></pattern>
-  </defs>
-  <rect x="1" y="1" width="1198" height="268" rx="22" fill="url(#bg)" stroke="#285B52" stroke-width="2"/>
-  <rect x="2" y="2" width="1196" height="266" rx="21" fill="url(#grid)"/>
-  <text x="36" y="42" fill="#72E8CE" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="2">QUALITY PULSE / BUILD SIGNAL</text>
-  <text x="36" y="74" fill="#F4FBF8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="750">Progress you can inspect.</text>
-  <text x="1160" y="43" text-anchor="end" fill="#92AAA5" font-family="ui-monospace,Consolas,monospace" font-size="11">OBSERVE / REVIEW / RELEASE</text>
-  <path d="M70 128H1130" stroke="#23434A" stroke-width="1.5"/>
-  <path d="M70 128H1130" stroke="#54EBCB" stroke-width="2.5" stroke-dasharray="4 16" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-80" dur="3.4s" repeatCount="indefinite"/>
-  </path>
-  <rect x="70" y="94" width="1060" height="68" rx="12" fill="url(#sweep)">
-    <animate attributeName="x" values="70;1070;70" dur="8s" repeatCount="indefinite"/>
-  </rect>
-  <g font-family="Inter,Segoe UI,Arial,sans-serif">
-    <g transform="translate(165 128)">
-      <circle r="25" fill="#0F2B2A" stroke="#54EBCB" stroke-width="1.8"/>
-      <circle r="18" fill="none" stroke="#54EBCB" stroke-opacity=".35"><animate attributeName="r" values="18;31;18" dur="2.8s" repeatCount="indefinite"/></circle>
-      <path d="M-10 -7h20v15h-20zM-6 -12v5M6 -12v5" fill="none" stroke="#9BFFE5" stroke-width="1.8"/>
-      <text x="0" y="55" text-anchor="middle" fill="#F4FBF8" font-size="13" font-weight="700">CAPTURE</text>
-      <text x="0" y="73" text-anchor="middle" fill="#92AAA5" font-size="10.5">Real inputs</text>
-    </g>
-    <g transform="translate(455 128)">
-      <circle r="25" fill="#10283A" stroke="#4FC7F3" stroke-width="1.8"/>
-      <circle r="18" fill="none" stroke="#4FC7F3" stroke-opacity=".35"><animate attributeName="r" values="18;31;18" begin=".6s" dur="2.8s" repeatCount="indefinite"/></circle>
-      <path d="M-11 -7h22M-11 0h22M-11 7h14" stroke="#8ADFFF" stroke-width="2" stroke-linecap="round"/>
-      <text x="0" y="55" text-anchor="middle" fill="#F4FBF8" font-size="13" font-weight="700">BUILD</text>
-      <text x="0" y="73" text-anchor="middle" fill="#92AAA5" font-size="10.5">Focused changes</text>
-    </g>
-    <g transform="translate(745 128)">
-      <circle r="25" fill="#24213A" stroke="#A88BFF" stroke-width="1.8"/>
-      <circle r="18" fill="none" stroke="#A88BFF" stroke-opacity=".35"><animate attributeName="r" values="18;31;18" begin="1.2s" dur="2.8s" repeatCount="indefinite"/></circle>
-      <path d="M-11 0l7 7 15-16" fill="none" stroke="#C9BBFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="0" y="55" text-anchor="middle" fill="#F4FBF8" font-size="13" font-weight="700">REVIEW</text>
-      <text x="0" y="73" text-anchor="middle" fill="#92AAA5" font-size="10.5">Human approval</text>
-    </g>
-    <g transform="translate(1035 128)">
-      <circle r="25" fill="#102B22" stroke="#72E8CE" stroke-width="1.8"/>
-      <circle r="18" fill="none" stroke="#72E8CE" stroke-opacity=".35"><animate attributeName="r" values="18;31;18" begin="1.8s" dur="2.8s" repeatCount="indefinite"/></circle>
-      <path d="M-10 0l7 7 14-16" fill="none" stroke="#9BFFE5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="0" y="55" text-anchor="middle" fill="#F4FBF8" font-size="13" font-weight="700">RELEASE</text>
-      <text x="0" y="73" text-anchor="middle" fill="#92AAA5" font-size="10.5">Clear outcomes</text>
-    </g>
-  </g>
-  <g transform="translate(36 224)">
-    <rect width="1128" height="22" rx="11" fill="#10252B" stroke="#244F4C"/>
-    <rect x="4" y="4" width="1120" height="14" rx="7" fill="#183A3C"/>
-    <rect x="4" y="4" width="830" height="14" rx="7" fill="#1E8F7A">
-      <animate attributeName="width" values="720;920;720" dur="6s" repeatCount="indefinite"/>
-    </rect>
-    <path d="M8 11H1118" stroke="#9BFFE5" stroke-opacity=".35" stroke-dasharray="2 16">
-      <animate attributeName="stroke-dashoffset" values="0;-36" dur="2.5s" repeatCount="indefinite"/>
-    </path>
-  </g>
-  <text x="36" y="205" fill="#92AAA5" font-family="ui-monospace,Consolas,monospace" font-size="10.5">TRACEABLE INPUTS</text>
-  <text x="1164" y="205" text-anchor="end" fill="#72E8CE" font-family="ui-monospace,Consolas,monospace" font-size="10.5">VISIBLE PROGRESS</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Clearcut Labs quality dashboard</title><desc id="desc">An animated dashboard with a live activity chart, build progress indicators, and a human review gate for each release.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071219"/><stop offset="1" stop-color="#141B31"/></linearGradient><linearGradient id="mint"><stop stop-color="#54EBCB"/><stop offset="1" stop-color="#2D9B91"/></linearGradient><linearGradient id="blue"><stop stop-color="#73DDF5"/><stop offset="1" stop-color="#4A88D4"/></linearGradient><linearGradient id="violet"><stop stop-color="#C7B7FF"/><stop offset="1" stop-color="#8266D5"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#86B7B2" stroke-opacity=".05"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#bg)" stroke="#285B52" stroke-width="2"/><rect x="2" y="2" width="1196" height="296" rx="21" fill="url(#grid)"/>
+<text x="36" y="39" fill="#72E8CE" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="2">QUALITY PULSE / LIVE SYSTEMS</text><text x="36" y="71" fill="#F4FBF8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="750">Progress you can inspect.</text><text x="1160" y="40" text-anchor="end" fill="#92AAA5" font-family="ui-monospace,Consolas,monospace" font-size="11">BUILD / TEST / REVIEW</text>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+<g transform="translate(36 94)"><rect width="348" height="156" rx="15" fill="#0C2029" stroke="#285C58"/><text x="20" y="27" fill="#72E8CE" font-size="10" font-weight="700" letter-spacing="1.4">ACTIVITY SIGNAL</text><text x="20" y="53" fill="#F4FBF8" font-size="18" font-weight="750">Focus is building</text>
+<g transform="translate(24 133)" fill="url(#mint)"><rect x="0" y="-17" width="16" height="17" rx="3"><animate attributeName="height" values="17;32;17" dur="2.8s" repeatCount="indefinite"/><animate attributeName="y" values="-17;-32;-17" dur="2.8s" repeatCount="indefinite"/></rect><rect x="30" y="-34" width="16" height="34" rx="3"><animate attributeName="height" values="34;20;34" begin=".3s" dur="2.8s" repeatCount="indefinite"/><animate attributeName="y" values="-34;-20;-34" begin=".3s" dur="2.8s" repeatCount="indefinite"/></rect><rect x="60" y="-24" width="16" height="24" rx="3"><animate attributeName="height" values="24;40;24" begin=".6s" dur="2.8s" repeatCount="indefinite"/><animate attributeName="y" values="-24;-40;-24" begin=".6s" dur="2.8s" repeatCount="indefinite"/></rect><rect x="90" y="-45" width="16" height="45" rx="3"><animate attributeName="height" values="45;29;45" begin=".9s" dur="2.8s" repeatCount="indefinite"/><animate attributeName="y" values="-45;-29;-45" begin=".9s" dur="2.8s" repeatCount="indefinite"/></rect><rect x="120" y="-31" width="16" height="31" rx="3"><animate attributeName="height" values="31;49;31" begin="1.2s" dur="2.8s" repeatCount="indefinite"/><animate attributeName="y" values="-31;-49;-31" begin="1.2s" dur="2.8s" repeatCount="indefinite"/></rect></g>
+<path d="M190 119l20-12 18 6 21-27 18 9 23-30 24 11" fill="none" stroke="#73DDF5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"><animate attributeName="stroke-dashoffset" values="0;-44" dur="2s" repeatCount="indefinite"/></path><circle cx="314" cy="75" r="5" fill="#73DDF5"><animate attributeName="r" values="4;7;4" dur="1.7s" repeatCount="indefinite"/></circle></g>
+<g transform="translate(426 94)"><rect width="348" height="156" rx="15" fill="#0D202D" stroke="#2C6380"/><text x="20" y="27" fill="#73DDF5" font-size="10" font-weight="700" letter-spacing="1.4">BUILD HEALTH</text><text x="20" y="53" fill="#F4FBF8" font-size="18" font-weight="750">Checks in motion</text>
+<g transform="translate(22 78)"><text x="0" y="0" fill="#A6C7D6" font-size="10">COMPILE</text><rect x="90" y="-9" width="210" height="7" rx="3.5" fill="#1B3A4A"/><rect x="90" y="-9" width="180" height="7" rx="3.5" fill="url(#blue)"><animate attributeName="width" values="130;194;130" dur="4.5s" repeatCount="indefinite"/></rect><text x="0" y="28" fill="#A6C7D6" font-size="10">TEST SUITE</text><rect x="90" y="19" width="210" height="7" rx="3.5" fill="#1B3A4A"/><rect x="90" y="19" width="150" height="7" rx="3.5" fill="url(#blue)"><animate attributeName="width" values="160;202;160" begin=".6s" dur="4.5s" repeatCount="indefinite"/></rect><text x="0" y="56" fill="#A6C7D6" font-size="10">PACKAGE</text><rect x="90" y="47" width="210" height="7" rx="3.5" fill="#1B3A4A"/><rect x="90" y="47" width="198" height="7" rx="3.5" fill="url(#blue)"><animate attributeName="width" values="180;205;180" begin="1.2s" dur="4.5s" repeatCount="indefinite"/></rect></g><circle cx="315" cy="25" r="4" fill="#73DDF5"><animate attributeName="opacity" values=".25;1;.25" dur="1.6s" repeatCount="indefinite"/></circle></g>
+<g transform="translate(816 94)"><rect width="348" height="156" rx="15" fill="#17182E" stroke="#5C5590"/><text x="20" y="27" fill="#C7B7FF" font-size="10" font-weight="700" letter-spacing="1.4">REVIEW GATE</text><text x="20" y="53" fill="#F4FBF8" font-size="18" font-weight="750">Human approval</text>
+<g transform="translate(56 103)"><circle r="31" fill="#29264A" stroke="#A88BFF" stroke-width="1.7"/><circle r="24" fill="none" stroke="#A88BFF" stroke-opacity=".3" stroke-dasharray="4 6"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/></circle><path d="M-14 0l9 9 20-22" fill="none" stroke="#D5C8FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="40" stroke-dashoffset="40"><animate attributeName="stroke-dashoffset" values="40;0;0;40" keyTimes="0;.2;.78;1" dur="4s" repeatCount="indefinite"/></path></g>
+<g transform="translate(112 84)"><rect width="196" height="19" rx="7" fill="#29264A"/><rect width="196" height="19" rx="7" fill="url(#violet)" opacity=".18"/><text x="12" y="13" fill="#E6DEFF" font-size="10" font-weight="650">Changes are inspectable</text><rect y="29" width="196" height="19" rx="7" fill="#29264A"/><text x="12" y="42" fill="#B6ACD9" font-size="10">No silent auto-apply</text></g><circle cx="315" cy="25" r="4" fill="#C7B7FF"><animate attributeName="opacity" values=".25;1;.25" begin=".7s" dur="1.6s" repeatCount="indefinite"/></circle></g>
+</g>
+<path d="M36 270H1164" stroke="#25464E" stroke-width="1"/><circle cx="40" cy="270" r="3" fill="#72E8CE"><animate attributeName="r" values="2;5;2" dur="2s" repeatCount="indefinite"/></circle><text x="54" y="275" fill="#92AAA5" font-family="ui-monospace,Consolas,monospace" font-size="10.5">TRACEABLE INPUTS</text><text x="1164" y="275" text-anchor="end" fill="#72E8CE" font-family="ui-monospace,Consolas,monospace" font-size="10.5">VISIBLE PROGRESS / REVIEWABLE RESULTS</text>
 </svg>
