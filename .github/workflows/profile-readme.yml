@@ -61,7 +61,10 @@ jobs:
               if not path.is_relative_to(root) or not path.is_file():
                   raise SystemExit(f"Missing or invalid local image: {source}")
               if path.suffix.lower() == ".svg":
-                  svg = ET.parse(path).getroot()
+                  try:
+                      svg = ET.parse(path).getroot()
+                  except ET.ParseError as error:
+                      raise SystemExit(f"Invalid SVG XML in {source}: {error}") from error
                   if svg.tag != "{http://www.w3.org/2000/svg}svg":
                       raise SystemExit(f"Invalid SVG root: {source}")
                   if "viewBox" not in svg.attrib:
