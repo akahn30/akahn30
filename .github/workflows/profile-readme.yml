@@ -29,7 +29,8 @@ jobs:
           readme = Path("README.md").read_text(encoding="utf-8")
           images = [source.split("#", 1)[0] for source in re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', readme)]
           sources = [source.split("#", 1)[0] for source in re.findall(r'<source\b[^>]*\bsrcset="([^"]+)"', readme)]
-          all_refs = set(images + sources)
+          markdown_images = re.findall(r'!\[[^\]]*\]\(([^)\s]+)', readme)
+          all_refs = set(images + sources + markdown_images)
           required = {
               "assets/hero-dark.svg",
               "assets/hero-light.svg",
