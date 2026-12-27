@@ -226,16 +226,11 @@ def render_stats(theme: str, public_repos: int, stars: int, followers: int, cont
         ("PUBLIC REPOS", f"{public_repos:,}"),
         ("STARS", f"{stars:,}"),
         ("FOLLOWERS", f"{followers:,}"),
-        ("TOTAL COMMITS", f"{contributions['commits']:,}"),
-        ("COMMITS / 12 MO", f"{contributions['commits_last_12_months']:,}"),
-        ("CONTRIBUTIONS / 12 MO", f"{contributions['contributions']:,}"),
-        ("CURRENT STREAK", f"{contributions['current_streak']}d"),
-        ("LONGEST STREAK", f"{contributions['longest_streak']}d"),
     ]
     parts = [svg_start(
-        f"GitHub profile stats for {USERNAME}",
+        f"GitHub public stats for {USERNAME}",
         f"Public repository, star, and follower counts for {USERNAME}. Updated {updated}.",
-        600, 448, c
+        600, 188, c
     )]
     parts.append(
         f'<text x="24" y="36" fill="{c["accent"]}" font-family="Inter,Segoe UI,Arial,sans-serif" '
@@ -244,16 +239,58 @@ def render_stats(theme: str, public_repos: int, stars: int, followers: int, cont
         f'font-family="ui-monospace,Consolas,monospace" font-size="11">UPDATED {updated.upper()}</text>'
     )
     for index, (label, value) in enumerate(metrics):
-        x = 24 + (index % 3) * 184
+        x = 24 + index * 184
         parts.append(
-            f'<rect x="{x}" y="{55 + (index // 3) * 118}" width="168" height="103" rx="12" '
+            f'<rect x="{x}" y="58" width="168" height="104" rx="12" '
             f'fill="{c["surface"]}" stroke="{c["line"]}"/>'
-            f'<text x="{x+15}" y="{82 + (index // 3) * 118}" fill="{c["muted"]}" '
+            f'<text x="{x+15}" y="88" fill="{c["muted"]}" '
             f'font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" '
             f'font-weight="700" letter-spacing="1.1">{label}</text>'
-            f'<text x="{x+15}" y="{132 + (index // 3) * 118}" fill="{c["text"]}" '
+            f'<text x="{x+15}" y="139" fill="{c["text"]}" '
             f'font-family="Inter,Segoe UI,Arial,sans-serif" font-size="35" '
             f'font-weight="800">{value}</text>'
+        )
+    parts.append("</svg>")
+    return "".join(parts)
+
+
+def render_streak(theme: str, contributions: dict[str, int], updated: str) -> str:
+    """Render the streak and commit metrics as three circular, theme-aware indicators."""
+    c = palette(theme)
+    metrics = [
+        ("TOTAL COMMITS", f"{contributions['commits']:,}"),
+        ("CURRENT STREAK", f"{contributions['current_streak']}d"),
+        ("LONGEST STREAK", f"{contributions['longest_streak']}d"),
+    ]
+    centers = (110, 300, 490)
+    parts = [svg_start(
+        f"GitHub streak and commit activity for {USERNAME}",
+        f"Total public commits, current contribution streak, and longest contribution streak. Updated {updated}.",
+        600, 238, c
+    )]
+    parts.append(
+        f'<text x="24" y="36" fill="{c["accent"]}" font-family="Inter,Segoe UI,Arial,sans-serif" '
+        f'font-size="12" font-weight="750" letter-spacing="2">STREAK / COMMIT RHYTHM</text>'
+        f'<text x="576" y="36" text-anchor="end" fill="{c["muted"]}" '
+        f'font-family="ui-monospace,Consolas,monospace" font-size="11">UPDATED {updated.upper()}</text>'
+    )
+    for index, ((label, value), center_x) in enumerate(zip(metrics, centers)):
+        ring_color = c["accent"] if index == 1 else c["line"]
+        parts.append(
+            f'<circle cx="{center_x}" cy="139" r="75" fill="{c["surface"]}" '
+            f'stroke="{c["line"]}" stroke-width="1.2"/>'
+            f'<circle cx="{center_x}" cy="139" r="65" fill="none" '
+            f'stroke="{c["track"]}" stroke-width="3"/>'
+            f'<circle cx="{center_x}" cy="139" r="65" fill="none" '
+            f'stroke="{ring_color}" stroke-width="2.5" stroke-linecap="round" '
+            f'stroke-dasharray="1.8 8.5" transform="rotate(-90 {center_x} 139)"/>'
+            f'<circle cx="{center_x}" cy="74" r="3.5" fill="{c["accent"]}"/>'
+            f'<text x="{center_x}" y="143" text-anchor="middle" fill="{c["text"]}" '
+            f'font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31" font-weight="800">'
+            f'{html.escape(value)}</text>'
+            f'<text x="{center_x}" y="170" text-anchor="middle" fill="{c["muted"]}" '
+            f'font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9.5" '
+            f'font-weight="750" letter-spacing=".7">{label}</text>'
         )
     parts.append("</svg>")
     return "".join(parts)
@@ -332,6 +369,10 @@ def main() -> None:
         )
         (OUT / f"languages-{theme}.svg").write_text(
             render_languages(theme, languages, updated),
+            encoding="utf-8",
+        )
+        (OUT / f"streak-{theme}.svg").write_text(
+            render_streak(theme, contributions, updated),
             encoding="utf-8",
         )
     (OUT / "profile-telemetry.json").write_text(

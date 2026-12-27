@@ -169,15 +169,19 @@
 
 <p align="center"><sub>These cards are generated from public repository data and refreshed daily by GitHub Actions. They are stored in this repository, so the README does not rely on an external stats-image service.</sub></p>
 
-## Contribution Activity & Commit Streaks
+## GitHub Streak
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/github-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/stats/github-light.svg">
-    <img alt="GitHub contribution totals, total commits, current streak, and longest streak for akahn30" src="assets/stats/github-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/streak-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stats/streak-light.svg">
+    <img alt="Circular GitHub streak indicators for total commits, current streak, and longest streak" src="assets/stats/streak-dark.svg" width="100%">
   </picture>
 </p>
+
+---
+
+## Contribution Snake
 
 <p align="center">
   <a href="https://github.com/akahn30?tab=overview">
@@ -189,4 +193,5 @@
   </a>
 </p>
 
-<p align="center"><sub>The contribution snake is regenerated daily and whenever the main branch is updated. Commit totals and streaks are refreshed by the profile telemetry workflow.</sub></p>
+<p align="center"><sub>The contribution snake is regenerated daily and whenever the main branch is updated. Commit totals and streaks refresh through the profile telemetry workflow.</sub></p>
+

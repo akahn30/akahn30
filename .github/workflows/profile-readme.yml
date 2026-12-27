@@ -50,6 +50,8 @@ jobs:
               "assets/stats/github-light.svg",
               "assets/stats/languages-dark.svg",
               "assets/stats/languages-light.svg",
+              "assets/stats/streak-dark.svg",
+              "assets/stats/streak-light.svg",
           }
           missing = required - all_refs
           if missing:
