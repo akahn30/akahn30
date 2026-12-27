@@ -1,88 +1,151 @@
 <p align="center">
-  <a href="https://github.com/prismai-labs/Prism-Ai"><img src="assets/identity/prism-logo.jpg" width="190" alt="Prism AI logo — purple prism with pink, yellow and green rays"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img alt="Aidan (@akahn30) — Founder at Clearcut Labs" src="assets/hero-dark.svg" width="100%">
+  </picture>
 </p>
 
-# Hi, I'm Aidan
+<p align="center">
+  <a href="https://github.com/clearcut-labs/Prism-Ai">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=1100&color=A78BFA&center=true&vCenter=true&width=640&lines=%3E+building+Prism+AI+%E2%80%94+notes+to+typeset+LaTeX;%3E+local-first+tools+with+zero+cloud+bloat;%3E+Python+%C2%B7+Rust+%C2%B7+TypeScript+%C2%B7+Ollama" alt="Typing terminal prompt">
+  </a>
+</p>
 
-I build **local-first research, writing and developer tools**. My main project is [Prism AI](https://github.com/prismai-labs/Prism-Ai), a workspace for moving from research notes to a finished LaTeX document.
+<p align="center">
+  <a href="https://github.com/clearcut-labs"><img src="https://img.shields.io/badge/Org-Clearcut_Labs-7c3aed?style=flat-square&logo=github" alt="Clearcut Labs"></a>
+  <a href="https://github.com/clearcut-labs/Prism-Ai"><img src="https://img.shields.io/badge/Flagship-Prism_AI-db2777?style=flat-square" alt="Prism AI"></a>
+  <a href="https://clearcut-labs.github.io/Prism-Ai/"><img src="https://img.shields.io/badge/Live_Demo-Browser_Workspace-0284c7?style=flat-square" alt="Browser Workspace"></a>
+  <a href="https://dev.to/prismaidev"><img src="https://img.shields.io/badge/Writing-DEV.to-111827?style=flat-square&logo=devdotto" alt="DEV.to"></a>
+</p>
 
-[Choose a path](#choose-a-path) · [Featured project](#featured-project) · [More projects](#more-projects) · [Toolkit](#toolkit) · [Connect](#connect)
+---
 
-## Choose a path
+## Interactive Terminal
 
-Expand a path to find a starting point.
+Click any command below to inspect what I'm building.
 
 <details open>
-  <summary><strong>Research and write a paper</strong></summary>
+  <summary><code>$ whoami</code></summary>
 
-  Start in [Prism Chat’s browser preview](https://prismai-labs.github.io/Prism-Ai/workspace.html?mode=chat) to explore projects and Markdown notes. Then open the [Studio preview](https://prismai-labs.github.io/Prism-Ai/workspace.html?mode=studio) to see the writing interface.
+  I'm **Aidan** (`@akahn30`), founder of **[Clearcut Labs](https://github.com/clearcut-labs)** — an independent studio building **local-first research, writing, and developer tools**.
 
-  Both previews use sample or simulated behavior. For the Windows workflow, follow the [first-session guide](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/first-session.md).
+  My flagship project is **[Prism AI](https://github.com/clearcut-labs/Prism-Ai)**, a Windows-first workspace that bridges messy research notes and Markdown drafts with a full LaTeX/BibTeX studio, backed by local Ollama models and bring-your-own-key cloud AI.
 </details>
 
 <details>
-  <summary><strong>Explore local AI output checks</strong></summary>
+  <summary><code>$ cat stack.json</code></summary>
 
-  [Prism Zero’s scripted quick start](https://github.com/prismai-labs/prism-zero#quick-start) walks through candidate generation and explicit checks without downloading a model. [Read the validation notes](https://github.com/prismai-labs/prism-zero/blob/main/VALIDATION.md) to see what a pass means.
+```json
+{
+  "languages": ["Python", "Rust", "TypeScript", "JavaScript"],
+  "local_ai": ["Ollama", "PyTorch", "Hugging Face", "PEFT", "LoRA"],
+  "writing_and_typesetting": ["Markdown", "LaTeX", "BibTeX", "Tectonic"],
+  "data_and_safety": ["SQLite", "JSONL", "JSON Schema", "Pydantic"],
+  "tooling": ["Git", "GitHub Actions", "Vite", "React", "Tkinter"]
+}
+```
+
 </details>
 
 <details>
-  <summary><strong>Browse developer tools</strong></summary>
+  <summary><code>$ ls -la projects/</code></summary>
 
-  Open the [Git Panic guide](https://github.com/prismai-labs/prism-git-panic/blob/main/docs/guide.md) for the local Git workflow, or see [Prism SDK’s usage example](https://github.com/prismai-labs/prism-sdk#usage-example) for the TypeScript URL helper.
+| Project | Role | Stack | Link |
+| --- | --- | --- | --- |
+| **Prism AI** | Research chat + LaTeX studio for Windows | JS · Ollama · LaTeX | [clearcut-labs/Prism-Ai](https://github.com/clearcut-labs/Prism-Ai) |
+| **Prism Zero** | Offline candidate generation & rule checks | Python · LoRA | [clearcut-labs/prism-zero](https://github.com/clearcut-labs/prism-zero) |
+| **Prism Git Panic** | Read-only-first Git reflog recovery CLI | Rust | [clearcut-labs/prism-git-panic](https://github.com/clearcut-labs/prism-git-panic) |
+| **FolderPilot** | Review-first desktop file organizer + undo | Python · Tkinter | [akahn30/FolderPilot](https://github.com/akahn30/FolderPilot) |
+| **Web Workspace (`pr`)** | React + Vite browser preview for Prism AI | TypeScript · Vite | [clearcut-labs/pr](https://github.com/clearcut-labs/pr) |
+| **Prism SDK** | TypeScript endpoint URL helper | TypeScript | [clearcut-labs/prism-sdk](https://github.com/clearcut-labs/prism-sdk) |
+| **Prism Docs** | Cross-project documentation index | Markdown | [clearcut-labs/prism-docs](https://github.com/clearcut-labs/prism-docs) |
+
 </details>
 
 <details>
-  <summary><strong>Find a project guide</strong></summary>
+  <summary><code>&gt; ./secret.sh</code></summary>
 
-  Browse [Prism Docs](https://github.com/prismai-labs/prism-docs) for links to maintained project documentation, or go directly to the [Prism AI handbook](https://github.com/prismai-labs/Prism-Ai/tree/Main/docs).
-</details>
+  ```text
+         /\
+        /  \      "Local-first means your notes, your models,
+       /____\      and your git history stay yours."
+      /      \
+     /________\   — Aidan @ Clearcut Labs
+  ```
 
-## Featured project
-
-[![Prism Chat browser preview in sample mode](https://raw.githubusercontent.com/prismai-labs/Prism-Ai/Main/assets/identity/prism-chat-browser-preview.png)](https://prismai-labs.github.io/Prism-Ai/workspace.html?mode=chat)
-
-*Click the preview to explore the sample Chat workspace.*
-
-**[Prism AI](https://github.com/prismai-labs/Prism-Ai)** brings two Windows applications together. Prism Chat organizes projects and Markdown notes. Prism Studio supports LaTeX papers, presentations, BibTeX references and PDF compilation.
-
-| Get started | Explore |
-| --- | --- |
-| [Windows releases](https://github.com/prismai-labs/Prism-Ai/releases) · [First session](https://github.com/prismai-labs/Prism-Ai/blob/Main/docs/first-session.md) | [Browser demo](https://prismai-labs.github.io/Prism-Ai/browser-demo.html) · [Project handbook](https://github.com/prismai-labs/Prism-Ai/tree/Main/docs) |
-
-## More projects
-
-| Prism Zero | Prism Git Panic |
-| --- | --- |
-| <a href="https://github.com/prismai-labs/prism-zero"><img src="assets/identity/zero-card-dark.svg#gh-dark-mode-only" width="100%" alt="Prism Zero"><img src="assets/identity/zero-card-light.svg#gh-light-mode-only" width="100%" alt="Prism Zero"></a> | <a href="https://github.com/prismai-labs/prism-git-panic"><img src="assets/identity/git-panic-card-dark.svg#gh-dark-mode-only" width="100%" alt="Prism Git Panic"><img src="assets/identity/git-panic-card-light.svg#gh-light-mode-only" width="100%" alt="Prism Git Panic"></a> |
-| An offline-first Python toolkit for generating and checking candidate outputs. [Try the scripted quick start](https://github.com/prismai-labs/prism-zero#quick-start). | A Rust CLI for inspecting local Git reflog entries and previewing a recovery branch. [Read the guide](https://github.com/prismai-labs/prism-git-panic/blob/main/docs/guide.md). |
-
-- **[Prism SDK](https://github.com/prismai-labs/prism-sdk)** — a TypeScript helper for joining endpoint URLs. [See the usage example](https://github.com/prismai-labs/prism-sdk#usage-example).
-- **[Prism Docs](https://github.com/prismai-labs/prism-docs)** — an index of maintained guides across the public Prism projects.
-
-## Toolkit
-
-| Area | Tools I work with |
-| --- | --- |
-| Languages | Python, Rust, TypeScript, JavaScript, HTML, CSS |
-| Local AI and evaluation | Ollama, PyTorch, Hugging Face, PEFT, LoRA |
-| Data and validation | SQLite, JSONL, JSON Schema, Pydantic |
-| Research and writing | Markdown, LaTeX, BibTeX, Tectonic |
-| Developer workflow | Git, command-line tools, GitHub Actions |
-
-## How I build
-
-I favor clear interfaces, visible previews and specific checks. When a tool uses a cloud provider or an experiment has limits, I aim to make that clear in the interface and documentation.
-
-<details>
-<summary>GitHub activity snapshot</summary>
-
-<a href="https://github.com/akahn30?tab=overview#js-contribution-activity-description"><img src="assets/activity.svg" width="100%" alt="GitHub calendar snapshot for 20 September to 19 December 2026"></a>
-
-13 complete weeks, 20 Sep to 19 Dec 2026. [Current calendar](https://github.com/akahn30?tab=overview#js-contribution-activity-description) · [Prism AI activity](https://github.com/prismai-labs/Prism-Ai/pulse)
+  Found the Easter egg! [Drop a note in the guestbook below](#sign-the-guestbook) and say hi.
 
 </details>
 
-## Connect
+---
 
-[Prism AI Labs](https://github.com/prismai-labs) · [Prism AI Discussions](https://github.com/prismai-labs/Prism-Ai/discussions) · [Discord community](https://discord.com/invite/JhuUjdX73k)
+## Featured Project
+
+[![Prism Chat browser preview in sample mode](https://raw.githubusercontent.com/clearcut-labs/Prism-Ai/Main/assets/identity/prism-chat-browser-preview.png)](https://clearcut-labs.github.io/Prism-Ai/workspace.html?mode=chat)
+
+**[Prism AI](https://github.com/clearcut-labs/Prism-Ai)** pairs **Prism Chat** (project organization + Markdown notes) with **Prism Studio** (LaTeX papers, presentations, BibTeX citations, and PDF compilation) — runnable locally with Ollama or with your own API key.
+
+> [Try the browser demo](https://clearcut-labs.github.io/Prism-Ai/browser-demo.html) · [Windows releases](https://github.com/clearcut-labs/Prism-Ai/releases) · [First session guide](https://github.com/clearcut-labs/Prism-Ai/blob/Main/docs/first-session.md)
+
+---
+
+## Playground
+
+### 1-Click Poll: What do you write technical docs or papers in?
+
+Click **Vote** on any row — a GitHub Action updates the live bars automatically.
+
+<!-- POLL:START -->
+| Stack | Votes | Vote |
+| --- | --- | --- |
+| **LaTeX / Tectonic** | `███████░░░░░░░` **50%** (1) | [Vote](https://github.com/akahn30/akahn30/issues/new?title=poll:latex&body=Just+click+Submit+new+issue+to+cast+your+vote!) |
+| **Markdown + Pandoc** | `███████░░░░░░░` **50%** (1) | [Vote](https://github.com/akahn30/akahn30/issues/new?title=poll:markdown&body=Just+click+Submit+new+issue+to+cast+your+vote!) |
+| **Typst** | `░░░░░░░░░░░░░░` **0%** (0) | [Vote](https://github.com/akahn30/akahn30/issues/new?title=poll:typst&body=Just+click+Submit+new+issue+to+cast+your+vote!) |
+| **Notion / Google Docs** | `░░░░░░░░░░░░░░` **0%** (0) | [Vote](https://github.com/akahn30/akahn30/issues/new?title=poll:docs&body=Just+click+Submit+new+issue+to+cast+your+vote!) |
+
+<!-- POLL_DATA:{"latex":1,"markdown":1,"typst":0,"docs":0} -->
+<!-- POLL:END -->
+
+### Sign the Guestbook
+
+Want to leave a note on this profile? **[Sign the guestbook →](https://github.com/akahn30/akahn30/issues/new?title=guestbook:+Hello!&body=Leave+your+message+below+%28keep+it+friendly%29:&labels=guestbook)** (A GitHub Action appends your handle and message automatically.)
+
+<!-- GUESTBOOK:START -->
+| Visitor | Note | Date |
+| --- | --- | --- |
+| [@akahn30](https://github.com/akahn30) | Welcome to Clearcut Labs — drop a note anytime! | 2026-12-26 |
+<!-- GUESTBOOK:END -->
+
+---
+
+## Live Telemetry
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=akahn30&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=akahn30&show_icons=true&theme=default&hide_border=true">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=akahn30&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=akahn30&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=akahn30&layout=compact&theme=default&hide_border=true">
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akahn30&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=akahn30&theme=tokyonight&hide_border=true&background=0d1117">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=akahn30&theme=default&hide_border=true">
+    <img src="https://streak-stats.demolab.com?user=akahn30&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akahn30/akahn30/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akahn30/akahn30/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/akahn30/akahn30/output/github-contribution-grid-snake-dark.svg" width="100%">
+  </picture>
+</p>
