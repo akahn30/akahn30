@@ -77,7 +77,7 @@ Open a command to explore my setup, projects, and a small Easter egg.
      /          /________\   — Aidan @ Clearcut Labs
   ```
 
-  **Achievement unlocked:** You found the Easter egg! Leave a note in the guestbook below.
+  **Achievement unlocked:** You found the Easter egg! Explore the featured projects below.
 
 </details>
 
@@ -141,32 +141,13 @@ Open a command to explore my setup, projects, and a small Easter egg.
   <sub>Small, focused steps. Visible progress. Review before release.</sub>
 </p>
 
-### Sign the Guestbook
-
-Want to leave a note on this profile? **[Sign the guestbook →](https://github.com/akahn30/akahn30/issues/new?title=guestbook:+Hello!&body=Leave+your+message+below+%28keep+it+friendly%29:&labels=guestbook)**
-
-<!-- GUESTBOOK:START -->
-| Visitor | Note | Date |
-| --- | --- | --- |
-| [@akahn30](https://github.com/akahn30) | Welcome to Clearcut Labs — drop a note anytime! | 2026-12-26 |
-<!-- GUESTBOOK:END -->
-
 ---
 
 ## Live Telemetry
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=akahn30&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=akahn30&show_icons=true&theme=default&hide_border=true">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=akahn30&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=akahn30&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=akahn30&layout=compact&theme=default&hide_border=true">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akahn30&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages">
-  </picture>
-</p>
+| GitHub Stats | Top Languages |
+|:--:|:--:|
+| ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=akahn30&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=8affd4&icon_color=43c8ff&text_color=c9d5e7) | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=akahn30&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=8affd4&text_color=c9d5e7) |
 
 <p align="center">
   <picture>
