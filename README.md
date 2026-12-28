@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>Building thoughtful tools for research, writing, and developers.</strong>
+  <strong>Independent builder at Clearcut Labs. Research tools, local-first AI, and software that puts people in control.</strong>
 </p>
 
 <p align="center">
@@ -36,21 +36,23 @@ I care about building software that feels considered: useful workflows, clear in
 
 ## Selected work
 
+Three projects. Three different problems. One focus on practical, carefully designed tools.
+
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="33.33%" valign="top">
       <a href="https://github.com/clearcut-labs/Prism-Ai"><img src="assets/prism-card.svg" width="100%" alt="Prism AI project card"></a>
       <h3><a href="https://github.com/clearcut-labs/Prism-Ai">Prism AI</a></h3>
       <p>A research and writing workspace that connects notes, references, and typeset documents.</p>
       <p><sub><a href="https://github.com/clearcut-labs/Prism-Ai">Repository</a> · <a href="https://clearcut-labs.github.io/Prism-Ai/">Live demo</a></sub></p>
     </td>
-    <td width="33%" valign="top">
+    <td width="33.33%" valign="top">
       <a href="https://github.com/clearcut-labs/prism-zero"><img src="assets/prism-zero-card.svg" width="100%" alt="Prism Zero project card"></a>
       <h3><a href="https://github.com/clearcut-labs/prism-zero">Prism Zero</a></h3>
       <p>Offline candidate generation with explicit verification.</p>
       <p><sub><a href="https://github.com/clearcut-labs/prism-zero#quick-start">Quick start</a></sub></p>
     </td>
-    <td width="33%" valign="top">
+    <td width="33.33%" valign="top">
       <a href="https://github.com/clearcut-labs/prism-git-panic"><img src="assets/git-panic-card.svg" width="100%" alt="Prism Git Panic project card"></a>
       <h3><a href="https://github.com/clearcut-labs/prism-git-panic">Prism Git Panic</a></h3>
       <p>Read-only-first Rust tooling for Git reflog recovery.</p>
@@ -74,7 +76,7 @@ A look at how I approach building: explore a problem, organize the moving parts,
 ## GitHub activity
 
 <p align="center">
-  <sub>Live profile graphics are provided by the repository's generated SVG assets. If a remote statistic service is unavailable, the rest of this profile remains usable.</sub>
+  <sub>Selected GitHub activity and language statistics. External stat images may occasionally be unavailable or delayed.</sub>
 </p>
 
 <table>

@@ -1,18 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="190" viewBox="0 0 580 190" role="img" aria-labelledby="title desc">
-  <title id="title">Prism Zero</title>
-  <desc id="desc">A dark teal and blue card showing the Prism Zero candidate generation, rule checking, and curation workflow.</desc>
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0A1020"/><stop offset="1" stop-color="#102B37"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8DF4F0"/><stop offset="1" stop-color="#13B8D4"/></linearGradient></defs>
-  <rect width="580" height="190" rx="20" fill="url(#bg)"/>
-  <text x="28" y="42" fill="#8DF4F0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2">PYTHON  /  EXPERIMENTAL TOOLKIT</text>
-  <text x="26" y="92" fill="#F6F8FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="39" font-weight="750">Prism Zero</text>
-  <text x="28" y="122" fill="#B7C9DA" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15">Generate candidates. Check explicit rules.</text>
-  <text x="28" y="143" fill="#B7C9DA" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15">Curate only what passes.</text>
-  <g transform="translate(360 40)" font-family="Inter, Segoe UI, Arial, sans-serif">
-    <rect width="174" height="34" rx="9" fill="#142C3A" stroke="#2D8795"/><text x="15" y="22" fill="#DFFDFC" font-size="12" font-weight="700">01  GENERATE</text>
-    <path d="M87 35V48" stroke="url(#a)" stroke-width="2"/>
-    <rect y="49" width="174" height="34" rx="9" fill="#142C3A" stroke="#2D8795"/><text x="15" y="71" fill="#DFFDFC" font-size="12" font-weight="700">02  VERIFY</text>
-    <path d="M87 84V97" stroke="url(#a)" stroke-width="2"/>
-    <rect y="98" width="174" height="34" rx="9" fill="#142C3A" stroke="#2D8795"/><text x="15" y="120" fill="#DFFDFC" font-size="12" font-weight="700">03  CURATE</text>
-  </g>
-  <rect x="1" y="1" width="578" height="188" rx="19" fill="none" stroke="#13B8D4" stroke-opacity=".32"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+<title id="title">Prism Zero</title><desc id="desc">A Python toolkit for candidate generation, explicit rule verification, and curation.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071A20"/><stop offset=".65" stop-color="#0D2936"/><stop offset="1" stop-color="#102E32"/></linearGradient><linearGradient id="mint"><stop stop-color="#9BFFE1"/><stop offset=".55" stop-color="#55D8D0"/><stop offset="1" stop-color="#53A9E8"/></linearGradient><radialGradient id="aura"><stop stop-color="#30CDB7" stop-opacity=".22"/><stop offset="1" stop-color="#30CDB7" stop-opacity="0"/></radialGradient><filter id="glow"><feGaussianBlur stdDeviation="8"/></filter></defs>
+<rect x="1" y="1" width="1198" height="378" rx="26" fill="url(#bg)" stroke="#326C70" stroke-width="1.5"/>
+<ellipse cx="950" cy="175" rx="290" ry="210" fill="url(#aura)"/>
+<path d="M0 320Q330 190 600 330T1200 290" fill="none" stroke="#62DCC8" stroke-opacity=".1" stroke-width="45"/>
+<text x="58" y="66" fill="#8FF0E0" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="3">PYTHON / EXPERIMENTAL TOOLKIT</text>
+<text x="54" y="159" fill="#F2FFFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="70" font-weight="780" letter-spacing="-2.5">Prism Zero</text>
+<text x="60" y="211" fill="#D4F4EF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24">Generate candidates. Verify explicit rules.</text>
+<text x="60" y="247" fill="#9CC8C7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19">Curate only what passes. Keep the process inspectable.</text>
+<g font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700"><rect x="60" y="294" width="132" height="36" rx="18" fill="#123842" stroke="#388D91"/><text x="126" y="317" text-anchor="middle" fill="#A8F5E8">CANDIDATES</text><rect x="204" y="294" width="119" height="36" rx="18" fill="#123842" stroke="#388D91"/><text x="263" y="317" text-anchor="middle" fill="#A8F5E8">RULES</text><rect x="335" y="294" width="115" height="36" rx="18" fill="#123842" stroke="#388D91"/><text x="392" y="317" text-anchor="middle" fill="#A8F5E8">CURATION</text></g>
+<g transform="translate(715 69)">
+ <rect x="20" y="16" width="400" height="237" rx="19" fill="#06161D" opacity=".65" filter="url(#glow)"/>
+ <rect width="420" height="237" rx="17" fill="#0D222C" stroke="#39747C" stroke-width="1.5"/>
+ <text x="26" y="34" fill="#8CE8DA" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">THREE-STAGE PIPELINE</text>
+ <g>
+  <rect x="26" y="56" width="368" height="45" rx="9" fill="#143744" stroke="#3B8992"/>
+  <circle cx="51" cy="78" r="11" fill="#1B6670"/><path d="M46 78h10M51 73v10" stroke="#C6FFF5" stroke-width="2" stroke-linecap="round"/>
+  <text x="76" y="74" fill="#E8FFFA" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">01 / GENERATE</text><text x="76" y="90" fill="#91C8C6" font-family="Inter,Arial,sans-serif" font-size="10">Create candidate outputs</text>
+  <path d="M210 102V116" stroke="url(#mint)" stroke-width="2.5" stroke-linecap="round"/><path d="M205 112l5 6 5-6" fill="none" stroke="#75E7D3" stroke-width="2"/>
+  <rect x="26" y="119" width="368" height="45" rx="9" fill="#15313B" stroke="#418C8C"/>
+  <circle cx="51" cy="141" r="11" fill="#246B67"/><path d="M45 141l4 4 8-9" fill="none" stroke="#C8FFF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="76" y="137" fill="#E8FFFA" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">02 / VERIFY</text><text x="76" y="153" fill="#91C8C6" font-family="Inter,Arial,sans-serif" font-size="10">Apply explicit checks</text>
+  <path d="M210 165V179" stroke="url(#mint)" stroke-width="2.5" stroke-linecap="round"/><path d="M205 175l5 6 5-6" fill="none" stroke="#75E7D3" stroke-width="2"/>
+  <rect x="26" y="182" width="368" height="45" rx="9" fill="#173A38" stroke="#56A995"/>
+  <circle cx="51" cy="204" r="11" fill="#287D68"/><path d="M45 204h12M51 198v12" stroke="#D1FFF1" stroke-width="2" stroke-linecap="round"/>
+  <text x="76" y="200" fill="#E8FFFA" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">03 / CURATE</text><text x="76" y="216" fill="#91C8C6" font-family="Inter,Arial,sans-serif" font-size="10">Keep reviewed results</text>
+ </g>
+ <circle r="4" fill="#9BFFE1"><animateMotion dur="5s" repeatCount="indefinite" path="M10 78H410V141H10V204H410"/></circle>
+</g>
+<path d="M1110 38v300" stroke="#72DCCB" stroke-opacity=".2" stroke-dasharray="3 8"/>
+<rect x="1" y="1" width="1198" height="378" rx="25" fill="none" stroke="url(#mint)" stroke-opacity=".45"/>
 </svg>
